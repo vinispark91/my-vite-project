@@ -1,0 +1,3037 @@
+/* README */
+
+/* Minimum border-width that can be used is 0.0728rem and not 0.0625rem, otherwise border will be computed to 0px on a Sony Experia D6503.
+This might apply to other propertis than border as well */
+
+/* OVERRIDE */
+/*Avoid the sapui5 color to shine through in transitions between apps*/
+.sapUiBody {
+  background: #ffffff !important;
+}
+
+/* APP */
+
+.z_atom_app {
+  background: #ffffff !important;
+}
+
+.z_atom_page {
+  background: #ffffff !important;
+}
+
+.z_atom_page.mod_page_signalblank {
+  background: #012a4c !important;
+}
+
+/*.z_astom_page.z_atom_dfo_logo {
+  background: #fff !important;
+}
+
+.z_atom_dfo_logo {
+  background-image: url(./../images/logo_dfo.svg) !important;
+  background-repeat: no-repeat !important;
+  background-position: 50% 30% !important;
+  background-size: 75vw !important;
+}/*
+
+/* mod_page_sent is similar to mod_page_signallogo, but with a different icon*/
+.z_atom_page.mod_page_sent {
+  background: #012a4c !important;
+}
+
+.z_atom_page.mod_page_sent:before {
+  font-family: "icomoon";
+  font-size: 5rem;
+  content: "\f1d8";
+  color: #ffffff;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  display: block;
+  position: absolute;
+  top: 30%;
+  line-height: 0;
+}
+
+.z_atom_page.mod_page_sent .sapMText {
+  color: #ffffff;
+  font-size: 2.5rem;
+  width: 100%;
+  text-align: center !important;
+  position: absolute;
+  top: 50%;
+}
+
+.z_atom_page-background-icon {
+  color: #ffffff;
+  font-size: 10rem;
+}
+
+/* The section gets the wrong height if not (default: 3em) */
+.z_atom_page.sapMPageWithHeader > section {
+  top: 3.125rem;
+}
+
+/* The section gets the wrong height if not (default: 3em) */
+.z_atom_page.sapMPageWithFooter > section {
+  bottom: 5rem;
+}
+
+/* The z_footer_refusjoner on travel is only 4rem */
+.z_atom_page.sapMPageWithFooter.mod-travel-page > section {
+  bottom: 4rem;
+}
+.z_atom_page.sapMPageWithHeader.sapMPageWithSubHeader > section {
+  top: 6.25rem;
+}
+
+/* HEADERS */
+.z_atom_header {
+  background-color: #012a4c !important;
+  background-image: none !important;
+  height: 3.125rem;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+}
+
+/* the middle bar takes full width, so margin-left=width of .z_atom_header-icon.mod_icon_left */
+.z_atom_header > .sapMBarMiddle {
+  text-align: left;
+  margin-left: 4.375rem;
+}
+
+.z_atom_header > .sapMBarMiddle > .sapMBarContainer {
+  padding: 0;
+  height: 3.125rem;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-align-items: center;
+  align-items: center;
+}
+
+.z_atom_header > .sapMBarRight {
+  padding: 0 0.625rem 0 0;
+}
+
+/* Remove fiori signature line*/
+.z_atom_header::before {
+  border-top: none;
+}
+
+.z_atom_header-icon {
+  color: #ffffff !important;
+  text-shadow: none;
+  font-size: 1rem;
+  height: 100%;
+  line-height: 3.125rem;
+}
+
+.z_atom_header-icon.mod-logo {
+  font-size: 10rem;
+}
+
+.z_atom_header-icon.sapUiIcon {
+  vertical-align: middle;
+}
+
+.z_atom_header-icon.mod_icon_left {
+  font-size: 1.875rem;
+  padding-left: 0.9375rem;
+  padding-right: 1.5625rem;
+}
+
+.z_atom_header-icon.mod_menu_icon_left {
+  font-size: 1.25rem;
+  padding-left: 1.75rem;
+  padding-right: 1.375rem;
+  outline: none;
+}
+
+.z_atom_header-icon.mod_icon_right {
+  padding: 0 1.0625rem;
+  color: #ffffff;
+  text-shadow: none;
+  font-size: 1rem;
+  position: relative;
+}
+
+.z_atom_header-icon.mod_icon_plus {
+  padding: 0 0.625rem;
+  color: #ffffff;
+  text-shadow: none;
+  font-size: 1.875rem;
+  margin: 0;
+}
+
+.z_atom_button.mod_header_button_text {
+  width: inherit;
+  height: inherit;
+  padding-top: 0;
+  padding-bottom: 0;
+  margin: 0 !important;
+  font-size: 0.875rem;
+  color: #ffffff;
+  text-shadow: none;
+}
+
+/* Used in Z_DFO_APP_INTRO*/
+.z_atom_button.mod_pos_abs_right_top {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: initial;
+  padding-right: 0.3125rem;
+  z-index: 2;
+}
+
+.z_atom_button.mod_header_button_text > .sapMBtnInner {
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  padding: 0 0.3125rem;
+}
+
+.z_atom_button.mod_header_button_text > .sapMBtnInner > .sapMBtnContent {
+  font-family: Arial;
+  color: #ffffff;
+  font-size: 0.875rem;
+  line-height: 3.125rem;
+}
+
+.z_atom_header-text {
+  font-family: Arial;
+  color: #ffffff !important;
+  text-shadow: none;
+  font-size: 1rem;
+  font-weight: bold;
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -ms-user-select: none !important;
+}
+
+/* remove padding to the left of the icon */
+.z_atom_header > .sapMBarLeft {
+  padding-left: 0;
+}
+
+/* SUBHEADERS */
+.z_atom_subheader {
+  background-color: #012a4c !important;
+  opacity: 0.85;
+  background-image: none !important;
+  box-shadow: none;
+  -webkit-box-shadow: none;
+}
+
+.z_atom_subheader .sapUiIcon.ripple {
+  line-height: 3rem;
+}
+
+/* remove fiori signature line*/
+.z_atom_subheader::before {
+  border-top: none;
+}
+
+.z_atom_subheader1-text {
+  color: #ffffff !important;
+  text-shadow: none;
+  font-size: 0.75rem;
+  font-family: "Arial";
+}
+
+.z_atom_subheader2-text {
+  color: #ffffff !important;
+  text-shadow: none;
+  font-size: 1rem;
+  font-family: Arial;
+  font-weight: bold;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: relative;
+  text-align: center;
+  white-space: nowrap;
+  top: 0;
+}
+
+.z_atom_app.sapMApp .z_atom_subheader .sapUiIcon:focus {
+  outline: none;
+}
+
+.z_atom_subheader-icon_left {
+  padding-right: 1.9rem;
+  margin: 0 !important;
+  color: #ffffff;
+  text-shadow: none;
+  font-size: 1.2rem;
+  text-align: right;
+  width: initial;
+  -webkit-flex-grow: 1;
+  flex-grow: 1;
+  align-self: center;
+}
+
+.z_atom_subheader-icon_left:active {
+  background-color: #478fcc;
+}
+
+.z_atom_subheader-icon_left:before {
+  float: initial !important;
+}
+
+.z_atom_subheader-icon_right {
+  padding-left: 1.9rem;
+  margin: 0 !important;
+  color: #ffffff;
+  text-shadow: none;
+  font-size: 1.2rem;
+  text-align: left;
+  width: initial;
+  -webkit-flex-grow: 1;
+  flex-grow: 1;
+  align-self: center;
+}
+
+.z_atom_subheader-icon_right:active {
+  background-color: #478fcc;
+}
+
+.z_atom_subheader-icon_right:before {
+  float: initial !important;
+}
+
+/* remove padding to the left of the icon */
+.z_atom_subheader > .sapMBarLeft {
+  padding-left: 0;
+}
+
+.z_atom_subheader > .sapMBarMiddle > .sapMBarContainer {
+  display: -webkit-flex;
+  display: flex;
+  -webkit-align-items: center;
+  align-items: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+/* FOOTER SUM */
+.z_atom_footer_sum {
+  background-color: #f5f5f5 !important;
+  height: 5rem;
+  line-height: initial;
+  box-shadow: 0 -0.1875rem 0.1875rem rgba(0, 0, 0, 0.06),
+    0 -0.1875rem 0.375rem rgba(0, 0, 0, 0.11) !important;
+  text-shadow: none !important;
+}
+
+.z_atom_footer_sum.sapMPageFooter {
+  border-top: 0.0728rem solid rgba(153, 153, 153, 0.35);
+}
+
+.z_atom_footer_sum > .sapMBarLeft {
+  padding: 0;
+}
+
+.z_atom_footer_sum-line-numbers {
+  background-color: #f0f0f0;
+  width: 5rem;
+  height: 5rem;
+  margin-right: 0.875rem;
+  padding-right: 1.25rem;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.z_atom_footer_sum-line-numbers > .sapMFlexItem {
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+  padding-top: 1.25rem;
+}
+
+.z_atom_footer_sum-line-numbers > .sapMFlexItem:last-child {
+  padding-top: 0;
+  padding-bottom: 1.25rem;
+}
+
+.z_atom_footer_sum-line-numbers-icon {
+  color: #999;
+  font-size: 0.5rem;
+  padding-right: 0.3125rem;
+  vertical-align: middle;
+}
+
+.z_atom_footer_sum .z_atom_footer_sum-line-numbers-text.sapMText {
+  font-family: Arial;
+  font-size: 0.875rem;
+  color: #7a7a7a;
+}
+
+.z_atom_footer_sum-line-numbers
+  > .sapMFlexItem:first-child
+  .z_atom_footer_sum-line-numbers-text {
+  font-weight: bold;
+}
+
+.z_atom_footer_sum-line-description {
+  background-color: #f5f5f5;
+  height: 5rem;
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+}
+
+.z_atom_footer_sum .z_atom_footer_sum-line-description-text-main.sapMText {
+  font-size: 1.125rem;
+  font-family: ArialMt, Arial;
+  color: #4a4a4a;
+  padding-top: 1.25rem;
+}
+
+.z_atom_footer_sum .z_atom_footer_sum-line-description-text-sub.sapMText {
+  font-size: 0.875rem;
+  font-family: Arial;
+  color: #7a7a7a;
+  padding-bottom: 1.25rem;
+}
+
+/* FOOTERS GENERAL */
+.sapMPageFooter > div.sapMFooter-CTX {
+  border-top: none;
+}
+
+/* LIST HEADERS */
+.z_atom_list_header {
+  font-size: 0.875rem;
+  font-weight: bold;
+  font-family: Arial;
+  color: #7a7a7a;
+  background-color: rgba(153, 153, 153, 0.05);
+  border-top: 0.0728rem solid rgba(153, 153, 153, 0.35);
+  padding: 2.5rem 0.625rem 1.25rem 0.625rem;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.z_atom_list > .sapMListHdr {
+  font-size: 0.875rem;
+  font-weight: bold;
+  font-family: Arial;
+  color: #7a7a7a;
+  background-color: rgba(153, 153, 153, 0.05);
+  border-top: 0.0728rem solid rgba(153, 153, 153, 0.35);
+  border-bottom: 0.0728rem solid rgba(153, 153, 153, 0.35);
+  padding: 2.5rem 0.625rem 1.25rem 0.625rem;
+  text-shadow: none;
+  line-height: initial;
+  height: initial;
+}
+
+/* LISTS */
+.z_atom_list {
+  font-family: "Arial";
+  background-color: #ffffff;
+}
+
+.z_atom_list.mod-margin-below {
+  margin-bottom: 0.75rem !important;
+}
+
+.z_atom_list.mod-margin-top {
+  margin-top: 0.75rem;
+}
+
+.z_atom_list.mod-add-top-border {
+  border-top: 0.0728rem solid rgba(153, 153, 153, 0.35);
+}
+
+.z_atom_list.mod-add-bottom-border {
+  border-bottom: 0.0728rem solid rgba(153, 153, 153, 0.35);
+}
+
+.z_atom_list-item {
+  padding: 1.25rem 0 !important;
+  margin: 0 0.625rem;
+  border-bottom: 0.0728rem solid rgba(153, 153, 153, 0.35);
+  background-color: #ffffff !important;
+}
+
+.z_atom_list-item.mod-time_item {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.z_atom_list-item:focus {
+  outline: none !important;
+}
+
+.z_atom_list-item.mod-new-item {
+  animation-duration: 2s;
+  animation-name: new-item-fade;
+  -webkit-animation-duration: 2s;
+  -webkit-animation-name: new-item-fade;
+}
+
+@-webkit-keyframes new-item-fade {
+  0%,
+  25% {
+    background: rgba(0, 255, 0, 0.07);
+  }
+
+  100% {
+    background: transparent;
+  }
+}
+
+@keyframes new-item-fade {
+  0%,
+  25% {
+    background: rgba(0, 255, 0, 0.07);
+  }
+
+  100% {
+    background: transparent;
+  }
+}
+
+.z_atom_list-item.mod-singleselect {
+  /* fill the icon gap for list items that are not selected */
+  padding: 1.25rem 0 1.25rem 3.8125rem !important;
+}
+
+.z_atom_list-item.mod-singleselect
+  > .sapMLIBContent
+  > .sapMFlexBox
+  > .sapMFlexBox
+  > .sapMFlexItem
+  > .z_atom_list-item-text-main {
+  line-height: 1.5625rem;
+}
+
+.z_atom_list-item.mod-remove-last-child-border:last-child {
+  border-bottom: none;
+}
+
+.z_atom_list.mod-remove-last-child-border > .sapMListUl > li:last-child {
+  border-bottom: none;
+}
+
+.z_atom_list-item.mod-add-first-child-border:first-child {
+  border-top: 0.0728rem solid rgba(153, 153, 153, 0.35);
+}
+
+.z_atom_list-item-select-icon {
+  padding: 0 1.25rem;
+  color: #669900;
+  font-size: 1.3125rem;
+}
+
+.z_atom_list-item-text-main {
+  font-size: 1.125rem;
+  color: #003867;
+  white-space: normal;
+}
+
+.z_atom_list-item.is-non-clickable .z_atom_list-item-text-main {
+  font-size: 1.125rem !important;
+  color: #4a4a4a;
+  font-family: ArialMt, Arial;
+}
+
+.z_atom_list-item-container-left {
+  width: 3.75rem;
+  flex: 0 0 3.75rem;
+  -webkit-flex: 0 0 3.75rem;
+}
+
+.z_atom_list-item-container-left > .sapMFlexItem {
+  width: 3.75rem;
+}
+
+.z_atom_list-item-label-left {
+  font-size: 1.125rem !important;
+  color: #003867;
+}
+
+.z_atom_list-item.is-non-clickable .z_atom_list-item-label-left {
+  font-size: 1.125rem !important;
+  color: #b0b0b0;
+  font-family: ArialMt, Arial;
+}
+
+.z_atom_list-item-text-sub {
+  font-size: 0.875rem !important;
+  color: #4a4a4a;
+  padding-top: 0.3125rem;
+}
+
+.z_atom_list-item-text-sub.mod-remove-padding {
+  padding: 0;
+}
+
+.z_atom_list-item-text-sub.mod-italic {
+  font-style: italic;
+}
+
+.z_atom_list-item-text-nav {
+  font-size: 0.875rem !important;
+  color: #4a4a4a;
+  margin-left: 0.625rem;
+}
+
+.z_atom_list-item-split-grow {
+  -webkit-flex: 1 auto;
+  flex: 1 auto;
+}
+
+.z_atom_list-item-column-left {
+  min-width: 5rem;
+  padding-right: 0.875rem;
+  margin-right: 0.875rem;
+  border-right: 0.0728rem solid rgba(153, 153, 153, 0.35);
+  text-align: right;
+}
+
+.z_atom_list-item-column-left > .sapMFlexBox:only-of-type .sapMLabel {
+  font-size: 1rem;
+}
+
+.mod-time_item .z_atom_list-item-column-left {
+  margin: 0;
+  border-right: none;
+  padding: 0.875rem 1rem;
+  background-color: #e8f1f8;
+  align-items: center;
+  justify-content: center;
+}
+
+.mod-time_item .z_atom_list-item-column-left .sapMLabel {
+  justify-self: center;
+  display: flex;
+  padding: 0.125rem 0;
+}
+
+.z_atom_list-item-column-left.mod-extra-wide {
+  min-width: 8rem;
+}
+
+.sapMLIBTypeInactive.mod-time_item .z_atom_list-item-column-left {
+  background-color: #f5f5f5;
+}
+
+.sapMLIBTypeInactive .z_atom_list-item-column-left-text {
+  color: #b0b0b0;
+}
+
+.z_atom_list-item-column-left-text {
+  color: #7a7a7a;
+  font-size: 0.875rem;
+  font-family: Arial;
+  font-weight: bold;
+}
+
+.z_atom_list-item-column-left-text.mod-status-green {
+  color: #669900 !important;
+  font-weight: normal !important;
+}
+
+.z_atom_list-item-column-left-text.mod-status-red {
+  color: #d0021b !important;
+  font-weight: normal !important;
+}
+
+.z_atom_list-item-column-left-text.mod-status-text {
+  font-weight: normal !important;
+}
+
+.z_atom_list-item-colum-left-icon {
+  font-size: 0.5rem;
+  color: #7a7a7a;
+  padding: 0 0.3125rem 0 0;
+}
+
+.z_atom_list-item-split {
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.mod-time_item .z_atom_list-item-split-description {
+  padding: 1rem;
+  justify-content: center;
+}
+
+.z_atom_list-item-input .sapMInputBaseInner {
+  border: none;
+  padding: 0rem;
+  width: 1.5rem;
+  min-width: 1.5rem;
+}
+
+/* Added custom styling to fix numeric input text displayed wrong color when in read mode */
+.sapMLIBTypeInactive .z_atom_list-item-input .sapMInputBaseInner {
+  color: #b0b0b0;
+}
+
+/* Remove border from numeric timepicker when in focus*/
+.z_atom_list-item-input.sapMFocus
+  .sapMInputBaseContentWrapper:not(.sapMInputBaseContentWrapperState):not(
+    .sapMInputBaseReadonlyWrapper
+  ) {
+  border: none;
+}
+
+.z_atom_list-item-input > .sapMInputBaseContentWrapper {
+  border: none;
+}
+
+.z_atom_list-item-input.mod-minutes .sapMInputBaseInner {
+  text-align: end;
+}
+
+.z_atom_list-item-input-seperator {
+  padding-bottom: 0.185rem;
+  padding-left: 0.2rem;
+  padding-right: 0.2rem;
+}
+
+.z_atom_list-item-split-nav-icon {
+  padding: 0 0.625rem;
+  font-size: 1rem;
+  color: #7a7a7a;
+  pointer-events: none;
+}
+
+.z_atom_list-item-split-description-icon {
+  padding-left: 0.625rem;
+  font-size: 0.75rem;
+  color: #7a7a7a;
+}
+
+.z_atom_list-item-split-nav {
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.mod-time_item .z_atom_list-item-split-nav {
+  padding-right: 0.625rem;
+}
+
+/* if lististem is not selected */
+.z_atom_list-item.mod-singleselect
+  > .sapMLIBContent
+  > .sapMFlexBox
+  > .sapMFlexItem
+  > .sapUiIcon {
+  /* hide select icon */
+  display: none;
+}
+
+/* if listitem is selected */
+.z_atom_list1
+  > .sapMListUl
+  > .sapMLIBSelected
+  > .sapMLIBContent
+  > .sapMFlexBox
+  > .sapMFlexItem
+  > .sapUiIcon {
+  /* show select icon */
+  display: inline-block;
+}
+
+.z_atom_list-item-icon_right {
+  color: #012a4c;
+  font-size: 2rem;
+  padding-left: 0.6rem;
+}
+
+.z_atom_list1 .z_atom_list-item .sapMLIBContent .sapMFlexItem:nth-child(2) {
+  flex-grow: 1;
+}
+
+/* if listitem is selected */
+.z_atom_list1
+  > .sapMListUl
+  > .sapMLIBSelected
+  > .sapMLIBContent
+  > .sapMFlexBox
+  > .sapMFlexItem:first-child {
+  /* need to set min width. otherwise a long description will descrease the width of the flex item for the icon*/
+  min-width: 3.8125rem;
+}
+
+/* If listitem is selected */
+.z_atom_list1 > .sapMListUl > .sapMLIBSelected {
+  /* remove the background color from SAP that indicates that this is a selected listitem */
+  background-color: #ffffff;
+  /* remove padding due to select icon now being shown */
+  padding-left: 0 !important;
+}
+
+/* special fix for when there is only a main text. Since icon is larger than text, the selected line item is higher than the non-selected list items */
+.z_atom_list1 > .sapMListUl > .z_atom_list-item > .sapMLIBContent {
+  min-height: 1.5625rem;
+}
+
+/* remove text color flickering while pressing an item */
+.z_atom_list-item.sapMLIBActive .z_atom_list-item-text-main {
+  color: #003867;
+}
+.z_atom_list-item.sapMLIBActive.is-non-clickable .z_atom_list-item-text-main {
+  color: #4a4a4a;
+}
+.z_atom_list-item.sapMLIBActive .z_atom_list-item-text-sub {
+  color: #4a4a4a;
+}
+.z_atom_list-item.sapMLIBActive .z_atom_list-item-text-nav {
+  color: #4a4a4a;
+}
+.z_atom_list-item.sapMLIBActive .z_atom_list-item-column-left-text {
+  color: #7a7a7a;
+}
+.z_atom_list-item.sapMLIBActive .z_atom_list-item-split-description-icon {
+  color: #7a7a7a;
+}
+
+/* Styling for inactive listitems*/
+.z_atom_list-item.sapMLIBTypeInactive .z_atom_list-item-text-main {
+  color: #b0b0b0;
+  font-family: ArialMt, Arial;
+}
+
+.z_atom_list-item.sapMLIBTypeInactive .z_atom_list-item-text-sub {
+  color: #b0b0b0;
+}
+
+.z_atom_list-item.sapMLIBTypeInactive .z_atom_list-item-text-nav {
+  color: #b0b0b0;
+}
+
+.z_atom_list-item.sapMLIBTypeInactive .z_atom_list-item-split-description-icon {
+  color: #b0b0b0;
+}
+
+.z_atom_list-item.sapMLIBTypeInactive .z_atom_list-item-split-nav-icon {
+  display: none;
+}
+
+.z_atom_list-item.sapMLIBTypeInactive .z_atom_list-item-label-left {
+  color: #b0b0b0;
+}
+
+.z_atom_list-item.sapMLIBTypeInactive .z_atom_list-item-input-seperator {
+  color: #b0b0b0;
+}
+
+/********** LIST MENU **********/
+
+.z_atom_list_menu-item {
+  border: none;
+}
+
+.z_atom_list_menu-item:first-child {
+  border: none;
+  margin-top: 1rem;
+}
+
+.z_atom_list_menu-item:last-child {
+  margin-bottom: 1rem;
+}
+
+.z_atom_list_menu-item-icon {
+  color: #003867;
+  padding: 0 1.25rem;
+  font-size: 1.3125rem;
+}
+
+.z_atom_list_menu-item.sapMLIBActive {
+  background: none !important;
+}
+
+.z_atom_list_menu-item-text-main {
+  color: #003867 !important;
+}
+
+/* SEPARATOR */
+/* Height should force it to be as small as possible (1px creates it too large) */
+.z_atom_separator1 {
+  background-color: #999999;
+  opacity: 0.35;
+  height: 0.0001rem;
+  margin: 0;
+}
+
+/* TAB BARS */
+.z_atom_tab_bar {
+  background-color: #012a4c;
+}
+
+/* Reduce margins on scroll container*/
+.z_atom_tab_bar > .sapMITH > .sapMITBScrollContainer {
+  margin: 0 0 0 0;
+  background: #012a4c;
+}
+
+/* Hide any scroll arrows*/
+.z_atom_tab_bar > .sapMITH > .sapMITBArrowScroll {
+  visibility: hidden;
+}
+
+/* Remove the margins around the tab bar and use full width*/
+.z_atom_tab_bar > .sapMITH > .sapMITBScrollContainer > .sapMITBHead {
+  margin: 0 0 0 0;
+  padding: 0 0 0 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Remove padding between elements which causes scroll icons to appear */
+.z_atom_tab_bar .sapMITBItem.sapMITBFilter {
+  padding: 0 0 0 0;
+  width: 100%;
+}
+
+.z_atom_tab_bar .sapMITBItem.sapMITBFilter:last-child {
+  padding-right: 0;
+}
+
+/* Need to overwrite width (was 5 rem) in order to center align*/
+.z_atom_tab_bar .sapMITBItem > .sapMITBTab {
+  width: initial;
+  height: 100%;
+}
+
+/* Changes to text -  Need to overwrite width (was 5 rem) in order to center align*/
+.z_atom_tab_bar .sapMITBItem > .sapMITBText {
+  width: initial;
+  color: #ffffff;
+  text-shadow: none;
+  padding-top: 0rem;
+  opacity: 0.8;
+  position: relative;
+  top: -2rem;
+}
+
+/* Styling for the icon. Reset some styles*/
+.z_atom_tab_bar .sapMITBItem > .sapMITBTab > .sapMITBFilterIcon {
+  border: none;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+  line-height: initial;
+  opacity: 0.8;
+  font-size: 0.9rem;
+  height: initial;
+  padding-top: 1rem;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+/* Remove border outline from icon on click */
+.z_atom_tab_bar .sapMITBItem > .sapMITBTab > .sapUiIcon:focus {
+  outline: none;
+}
+
+.z_atom_tab_bar .sapMITBItem > .sapMITBTab > .sapMITBFilterIcon:before {
+  float: none;
+}
+
+.z_atom_tab_bar .sapMITBItem > .sapMITBContentArrow {
+  position: relative;
+  top: -1.65rem;
+}
+
+/* Make selected item non-transparent*/
+.z_atom_tab_bar
+  .sapMITBItem.sapMITBSelected
+  > .sapMITBTab
+  > .sapMITBFilterIcon {
+  opacity: 1 !important;
+}
+
+/* Change the line color of the selected item*/
+.z_atom_tab_bar .sapMITBItem.sapMITBSelected > .sapMITBContentArrow {
+  border-bottom-color: #d0021b;
+  border-bottom-width: 0.25rem;
+}
+
+/* Increase opacity of text in selected item*/
+.z_atom_tab_bar .sapMITBItem.sapMITBSelected > .sapMITBText {
+  opacity: 1;
+}
+
+/* Remove background and color */
+.z_atom_tab_bar .sapMITBItem > .sapMITBTab > .sapMITBFilterDefault {
+  background: none;
+  color: #ffffff;
+}
+
+/* BUTTONS */
+/* Padding-bottom is to get the box-shadow visible when using ripple effect */
+.z_atom_button {
+  height: 3.75rem;
+  width: calc(100% - 1.25rem);
+  padding: 0;
+  padding-bottom: 2px;
+  margin-top: 1.25rem !important;
+  margin-bottom: 1rem !important;
+  margin-left: 0.625rem;
+  margin-right: 0.625rem;
+  /* Fit the box-shadow */
+  padding-left: 0.125rem;
+  padding-right: 0.125rem;
+  padding-bottom: 0.25rem;
+}
+
+.z_atom_button.mod_small {
+  height: 2.375rem;
+}
+
+.z_atom_button.mod_no_margin-top {
+  margin-top: 0 !important;
+}
+
+.z_atom_button.mod_text_left > .sapMBtnInner {
+  text-align: left;
+}
+
+.z_atom_full_width_button {
+  all: unset;
+  background: white;
+  margin: 1.25rem 0;
+  width: 100%;
+}
+
+.z_atom_full_width_button > .sapMFocusable {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: space-between;
+  padding: 1.25rem;
+}
+
+.z_atom_full_width_button .sapMBtnIcon {
+  color: #7a7a7a;
+  -webkit-text-fill-color: #7a7a7a; /* needed due to iOS */
+}
+
+.z_atom_full_width_button .sapMBtnContent {
+  font-size: 1.125rem;
+  color: #012a4c;
+  -webkit-text-fill-color: #012a4c; /* needed due to iOS */
+}
+
+.z_atom_button > .sapMBtnInner {
+  height: 100%;
+  background-image: none;
+  background-color: #012a4c;
+  box-shadow: 0 0 0.125rem 0 rgba(0, 0, 0, 0.12),
+    0 0.125rem 0.125rem 0 rgba(0, 0, 0, 0.24);
+  border: none;
+}
+
+.z_atom_button:focus > .sapMBtnInner {
+  outline: none !important;
+}
+
+.z_atom_button.mod_inverse_colors > .sapMBtnInner {
+  background-color: #fff;
+}
+
+.z_atom_button.mod_button_onboard > .sapMBtnInner {
+  background-color: #012a4c;
+}
+
+.z_atom_button.mod_green > .sapMBtnInner {
+  background-color: rgb(102, 153, 0);
+}
+
+.z_atom_button.mod-inactive > .sapMBtnInner {
+  background-color: rgba(0, 116, 193, 0.5);
+}
+
+.z_atom_button.mod-icon-right > .sapMBtnInner {
+  display: -webkit-flex;
+  display: flex;
+  -webkit-justify-content: center;
+  justify-content: center;
+}
+
+/* override text */
+.z_atom_button > .sapMBtnInner > .sapMBtnContent {
+  color: #ffffff;
+  text-shadow: none;
+  font-size: 1.125rem;
+  line-height: 3.75rem;
+  display: inline;
+  padding: 0;
+}
+
+.z_atom_button.mod_inverse_colors > .sapMBtnInner > .sapMBtnContent {
+  color: #012a4c;
+}
+
+.z_atom_button.mod_small > .sapMBtnInner > .sapMBtnContent {
+  line-height: 2.375rem;
+  font-size: 1rem;
+}
+
+.z_atom_button > .sapMBtnInner > .sapMBtnIcon {
+  color: #ffffff;
+  text-shadow: none;
+  font-size: 1.125rem;
+  line-height: 3.75rem;
+  width: initial;
+}
+
+.z_atom_button.mod_inverse_colors > .sapMBtnInner > .sapMBtnIcon {
+  color: #003867;
+}
+
+.z_atom_button.mod_small > .sapMBtnInner > .sapMBtnIcon {
+  line-height: 2.375rem;
+  font-size: 1rem;
+}
+
+.z_atom_button.mod-icon-right > .sapMBtnInner > .sapMBtnIcon {
+  order: 2;
+  padding-left: 0.625rem;
+}
+
+.z_atom_button.mod-icon-left > .sapMBtnInner > .sapMBtnIcon {
+  padding-right: 0.625rem;
+}
+
+.z_atom_button > .sapMBtnInner > .sapMBtnIconLeft {
+  position: initial;
+}
+
+.z_atom_button > .sapMBtnActive {
+  border: 0 !important;
+}
+
+.z_atom_button.ripple > .sapMBtnActive {
+  background-color: #012a4c !important;
+}
+
+.z_atom_button.mod_inverse_colors.ripple > .sapMBtnActive {
+  background-color: #fafafa !important;
+}
+
+.z_atom_button.ripple > .sapMBtnActive > .sapMBtnContent {
+  color: #ffffff !important;
+}
+
+.z_atom_button.mod_inverse_colors.ripple > .sapMBtnActive > .sapMBtnContent {
+  color: #003867 !important;
+}
+
+.z_atom_button.ripple > .sapMBtnActive > .sapMBtnIcon {
+  color: #ffffff !important;
+}
+
+.z_atom_button.mod_inverse_colors.ripple > .sapMBtnActive > .sapMBtnIcon {
+  color: #003867 !important;
+}
+
+/* MESSAGES */
+.z_atom_message {
+  width: 100%;
+  line-height: 2.25rem;
+  margin-bottom: 1.25rem;
+  margin-left: 0.625rem;
+  margin-right: 0.625rem;
+  width: calc(100% - 1.25rem) !important;
+}
+
+.z_atom_message.mod-top-margin {
+  margin-top: 1.25rem;
+}
+
+.z_atom_message1 {
+  background: rgba(0, 116, 193, 0.1);
+}
+
+.z_atom_message2 {
+  background: rgba(0, 116, 193, 0.1);
+}
+
+.z_atom_message3 {
+  background: rgba(248, 231, 28, 0.1);
+}
+
+.z_atom_message4 {
+  background: rgba(208, 2, 27, 0.1);
+}
+
+.z_atom_message5 {
+  background: rgba(102, 153, 0, 0.1);
+}
+
+.z_atom_message6 .sapMVBox > .sapMFlexItem:first-child {
+  display: flex;
+}
+
+.z_atom_message-icon {
+  /* 16px */
+  font-size: 1rem;
+  color: #999999;
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+  position: relative;
+}
+
+.z_atom_message-icon.sapUiIcon {
+  vertical-align: middle;
+}
+
+.z_atom_message-text {
+  font-size: 0.875rem;
+  color: #7a7a7a;
+  padding: 0.625rem 0.625rem 0.625rem 0;
+}
+
+.z_atom_message-link {
+  /* 14px */
+  font-size: 0.875rem;
+  color: #7a7a7a;
+  position: relative;
+}
+.z_atom_message-link:visited {
+  color: #7a7a7a !important;
+}
+
+.z_atom_message-link.mod_bg_is_dark {
+  color: #ffffff;
+}
+
+.z_atom_message-link.mod_bg_is_dark:visited {
+  color: #ffffff !important;
+}
+
+.z_atom_message-link.sapMLnk {
+  display: initial;
+}
+
+.z_atom_message-link.mod_bg_is_dark.sapMLnk:hover:not(.sapMLnkDsbl) {
+  color: #ffffff;
+}
+
+.z_atom_message-icon.mod_bg_is_dark {
+  color: #ffffff;
+}
+
+.z_atom_message.mod_bg_is_dark {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.z_atom_message > .sapMFlexItem {
+  min-width: 2.25rem;
+}
+
+.z_atom_message_list {
+  margin-top: 1.25rem;
+}
+
+.z_atom_message_list.mod-remove-top-margin {
+  margin-top: 0;
+}
+
+.z_atom_message_list-item {
+  border: 0;
+  background-color: #ffffff !important;
+}
+
+.z_atom_message_list-item:focus {
+  outline: none !important;
+}
+
+/* INPUT FIELDS */
+.z_atom_input {
+  margin: 1.25rem 0;
+  padding: 0 0.625rem;
+}
+
+.z_atom_input > .sapMInputBaseInner {
+  border: none;
+  padding-left: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+  color: #4a4a4a;
+  font-size: 0.875rem;
+}
+
+/* SEARCH FIELDS */
+.z_atom_search_field {
+  margin: 1.25rem 0;
+  padding: 0 0.625rem;
+}
+
+.z_atom_search_field > .sapMSFF {
+  padding-left: 1.25rem;
+  border: none;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24) !important;
+  height: 2.875rem;
+}
+
+.z_atom_search_field > .sapMSFF > .sapMSFI {
+  color: #4a4a4a;
+  height: 2.875rem;
+  font-size: 0.875rem;
+}
+
+.z_atom_search_field > .sapMSFF > .sapMSFI:focus {
+  color: #4a4a4a;
+}
+
+.z_atom_search_field > .sapMSFF > .sapMSFI::-webkit-input-placeholder {
+  color: #7a7a7a;
+}
+.z_atom_search_field > .sapMSFF > .sapMSFI:-moz-placeholder {
+  /* FF 4-18 */
+  color: #7a7a7a;
+}
+.z_atom_search_field > .sapMSFF > .sapMSFI::-moz-placeholder {
+  /* FF 19+ */
+  color: #7a7a7a;
+}
+.z_atom_search_field > .sapMSFF > .sapMSFI:-ms-input-placeholder {
+  /* IE 10+ */
+  color: #7a7a7a;
+}
+
+.z_atom_search_field > .sapMSFF > .sapMSFR {
+  height: 2.875rem;
+  line-height: 2.875rem;
+  padding-right: 1.25rem;
+  background-color: transparent;
+  right: 0;
+  z-index: 5;
+}
+
+.z_atom_search_field > .sapMSFF > .sapMSFR:after {
+  content: "\e610" !important;
+  font-family: "icomoon" !important;
+  color: #7a7a7a;
+}
+
+.z_atom_search_field > .sapMSFF > .sapMSFS {
+  padding-right: 1.25rem;
+  height: 2.875rem;
+  line-height: 2.875rem;
+  background-color: transparent;
+}
+
+.z_atom_search_field > .sapMSFF > .sapMSFS:after {
+  content: "\f002" !important;
+  font-family: "icomoon" !important;
+  color: #7a7a7a;
+}
+
+.z_atom_search_field.sapMSFVal > .sapMSFF > .sapMSFS:after {
+  display: none;
+}
+
+/* POPUPS */
+.z_atom_popup {
+  border: 0 !important;
+  box-shadow: 0 19px 38px rgba(0, 0, 0, 0.3), 0 15px 12px rgba(0, 0, 0, 0.22);
+  background-color: #fafafa;
+}
+
+.z_atom_popup > .sapMDialogTitle .sapMLabel {
+  color: #7a7a7a !important;
+  font-size: 1.125rem !important;
+  font-family: Arial;
+  font-weight: bold;
+  float: left;
+}
+
+.z_atom_popup > .sapMDialogTitle > .sapMBar {
+  background-color: #fafafa;
+}
+
+.z_atom_popup
+  > .sapMDialogTitle
+  > .sapMBar
+  > .sapMBarMiddle
+  > .sapMBarContainer {
+  line-height: 1.125rem;
+}
+
+.z_atom_popup > .sapMDialogTitle > .sapMBarMiddle > .sapMBarContainer {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.z_atom_popup > .sapMDialogTitle {
+  background-color: #fafafa !important;
+  box-shadow: none;
+  margin: 1.25rem 1.25rem 0 1.25rem;
+  height: 1.125rem;
+  line-height: 1.125rem;
+}
+
+.z_atom_popup > .sapMDialogSection {
+  background-color: #fafafa;
+}
+
+.z_atom_popup > .sapMDialogSection > .sapMDialogScroll {
+  background-color: #fafafa;
+}
+
+.z_atom_popup > .sapMDialogSection > .sapMDialogScroll > .sapMDialogScrollCont {
+  padding: 0;
+}
+
+.z_atom_popup-text {
+  font-size: 0.875rem;
+  color: #7a7a7a;
+  font-family: Arial;
+  margin: 1.25rem 1.25rem 0 1.25rem;
+}
+
+.z_atom_popup-textarea {
+  padding: 1.25rem 1.25rem 0 1.25rem !important;
+}
+
+.z_atom_popup-buttons {
+  -webkit-justify-content: flex-end;
+  justify-content: flex-end;
+  margin: 1.25rem 0.625rem 0.625rem 0;
+}
+
+.z_atom_popup-buttons-btn {
+  padding: 0;
+  height: initial;
+}
+
+.z_atom_popup-buttons-btn > .sapMBtnInner {
+  background-image: none !important;
+  border: 0;
+  padding: 0 0.625rem;
+  height: initial;
+  outline: none !important;
+}
+
+.z_atom_popup-buttons-btn > .sapMBtnActive {
+  background-color: initial !important;
+  border-color: initial !important;
+  color: initial !important;
+}
+
+.z_atom_popup-buttons-btn > .sapMBtnInner > .sapMBtnContent {
+  color: #003867;
+  font-size: 0.875rem;
+  line-height: initial;
+  padding: 0.625rem 0;
+  text-shadow: none;
+}
+
+/* POPUP RADIO LIST */
+.z_atom_popup_radio_options-list {
+  margin-top: 1.25rem;
+}
+
+.z_atom_popup_radio_options-list-item {
+  background-color: #fafafa !important;
+  margin: 0 1.25rem;
+  padding: 1.25rem 1.25rem 1.25rem 0 !important;
+  border-bottom: 0.0728rem solid rgba(153, 153, 153, 0.35);
+}
+
+.z_atom_popup_radio_options-list-item:first-child {
+  border-top: 0.0728rem solid rgba(153, 153, 153, 0.35);
+}
+
+.z_atom_popup_radio_options-list-item:focus {
+  outline: none !important;
+}
+
+.z_atom_popup_radio_options-list-item.sapMLIBActive
+  .z_atom_popup_radio_options-list-item-split-text {
+  /* remove text flickering when pressing an item */
+  color: #7a7a7a;
+}
+
+.z_atom_popup_radio_options-list-item.sapMLIBSelected
+  .z_atom_popup_radio_options-list-item-split-icon {
+  color: #669900;
+}
+
+.z_atom_popup_radio_options-list-item-split {
+  -webkit-justify-content: space-between;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.z_atom_popup_radio_options-list-item-split > .sapMFlexItem {
+  /* set min width equal to icon size in case of long texts */
+  min-width: 0.875rem;
+}
+
+.z_atom_popup_radio_options-list-item-split-text {
+  font-family: Arial;
+  font-size: 1rem;
+  color: #7a7a7a;
+  padding-right: 0.625rem;
+}
+
+.z_atom_popup_radio_options-list-item-split-icon {
+  font-size: 0.875rem;
+  color: #7a7a7a;
+}
+
+/* Change pin popup */
+/* z_atom_popup_changepin reuses z_atom_popup_radio_options as much as possible */
+.z_atom_popup_changepin-input_pin_box {
+  margin-top: 1.25rem;
+}
+
+.z_atom_message.mod_popup_change_pin {
+  margin-top: 1.25rem;
+}
+
+.z_atom_popup_changepin-confirmation_box {
+  top: -1.5rem;
+}
+
+.z_atom_popup.mod_popup_change_pin > section {
+  overflow: visible !important;
+}
+
+.pinInputFields .sapMInputBaseInner {
+  font-size: 1.875rem;
+  text-align: center;
+  border: 1px solid #d8d8d8;
+}
+
+.pinInputFields
+  .sapMInputBaseInner:not(.sapMInputBaseReadonlyWrapper):not(
+    .sapMInputBaseContentWrapperState
+  ):focus {
+  border-color: #d8d8d8;
+}
+
+/* Z_ATOM_POPUP_ERROR */
+.z_atom_popup_error {
+  box-shadow: 0 1.1875rem 2.375rem rgba(0, 0, 0, 0.3),
+    0 0.9375rem 0.75rem rgba(0, 0, 0, 0.3);
+  border: 0;
+}
+
+.z_atom_popup_error-header > div > .sapMBarContainer {
+  height: 7.5rem !important;
+}
+
+.sapMDialog.z_atom_popup_error .z_atom_popup_error-header {
+  height: 7.5rem;
+  background: #d0021b;
+}
+
+.z_atom_popup_info-header > div > .sapMBarContainer {
+  height: 7.5rem !important;
+}
+
+.sapMDialogTitle > .z_atom_popup_info-header {
+  height: 7.5rem;
+  background: #012a4c !important;
+  -webkit-box-shadow: none !important;
+  box-shadow: none !important;
+}
+
+.sapMDialogTitleGroup > .z_atom_popup_info-header {
+  height: 7.5rem;
+  background: #012a4c !important;
+  -webkit-box-shadow: none !important;
+  box-shadow: none !important;
+}
+
+.z_atom_popup_error > .sapMDialogSection {
+  background-color: #fafafa;
+  top: 4.5rem;
+}
+
+.z_atom_popup_error > .sapMDialogSection > .sapMDialogScroll {
+  height: auto;
+}
+
+.z_atom_popup_error
+  > .sapMDialogSection
+  > .sapMDialogScroll
+  > .sapMDialogScrollCont {
+  padding-top: 1.25rem;
+  padding-bottom: 4.5rem;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.z_atom_popup_error-icon {
+  color: #ffffff !important;
+  font-size: 3.75rem !important;
+  line-height: 0rem !important;
+  text-shadow: none;
+  position: relative;
+  top: 50%;
+  left: 1%;
+}
+
+.z_atom_popup_error-title {
+  display: block;
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 1.125rem;
+  color: #7a7a7a;
+  width: 100%;
+  text-align: center !important;
+}
+
+.z_atom_popup_error-text {
+  display: block;
+  font-family: Arial;
+  font-size: 0.875rem;
+  color: #7a7a7a;
+  margin-top: 0.3125rem;
+  margin-left: 0.625rem;
+  margin-right: 0.625rem;
+}
+
+.z_atom_popup_error-text.mod_subtext {
+  margin-top: 0.625rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Spinner icon */
+.z_atom_spinner_icon {
+  color: #ffffff;
+  font-size: 3.75rem;
+  -webkit-animation: anim-rotate 2.5s infinite linear;
+  animation: anim-rotate 2.5s infinite linear;
+}
+
+.z_atom_spinner_icon.mod_inverse_colors {
+  color: #7a7a7a;
+}
+
+@keyframes anim-rotate {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@-webkit-keyframes anim-rotate {
+  0% {
+    -webkit-transform: rotate(0);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+  }
+}
+
+/* Z_ATOM_TEXT_AREA */
+.z_atom_text_area {
+  width: 100%;
+  padding: 0;
+}
+
+.z_atom_text_area.sapMTextArea {
+  margin: 0;
+}
+
+.z_atom_text_area.sapMTextArea > .sapMInputBaseContentWrapper {
+  border: none;
+  border-top: 1px solid rgba(153, 153, 153, 0.35);
+  border-bottom: 1px solid rgba(153, 153, 153, 0.35);
+}
+
+.z_atom_text_area
+  > .sapMInputBaseContentWrapper
+  > .sapMInputBaseDynamicContent
+  > .sapMInputBaseInner.sapMTextAreaInner {
+  border-color: rgba(153, 153, 153, 0.35) !important;
+  border-top-width: 0.0728rem !important;
+  border-bottom-width: 0.0728rem !important;
+  border-left-width: 0 !important;
+  border-right-width: 0 !important;
+  padding: 1.25rem 0.625rem;
+  line-height: 1.125rem;
+  font-size: 0.875rem;
+  font-family: Arial;
+  color: #4a4a4a;
+  background-color: #ffffff;
+}
+
+.z_atom_text_area.is-error-state > .sapMTextAreaInner {
+  border-color: #d0021b !important;
+}
+
+.z_atom_text_area > .sapMTextAreaInner::-webkit-input-placeholder {
+  font-size: 0.875rem;
+  font-family: Arial;
+  color: #4a4a4a;
+  font-style: normal;
+}
+.z_atom_text_area > .sapMTextAreaInner:-moz-placeholder {
+  /* FF 4-18 */
+  font-size: 0.875rem;
+  font-family: Arial;
+  color: #4a4a4a;
+  font-style: normal;
+}
+.z_atom_text_area > .sapMTextAreaInner::-moz-placeholder {
+  /* FF 19+ */
+  font-size: 0.875rem;
+  font-family: Arial;
+  color: #4a4a4a;
+  font-style: normal;
+}
+.z_atom_text_area > .sapMTextAreaInner:-ms-input-placeholder {
+  /* IE 10+ */
+  font-size: 0.875rem;
+  font-family: Arial;
+  color: #4a4a4a;
+  font-style: normal;
+}
+
+.z_atom_text_area > .sapMInputBaseReadonlyInner {
+  background-color: #ffffff;
+}
+
+.z_atom_text_area.mod_padding {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}
+
+.z_atom_text_area.mod_spacing_end_of_page {
+  margin-bottom: 1.25rem;
+}
+
+.z_atom_text_area
+  > .sapMInputBaseContentWrapper:hover:not(
+    .sapMInputBaseContentWrapperState
+  ):not(.sapMInputBaseDisabledWrapper):not(.sapMInputBaseReadonlyWrapper) {
+  border: none;
+}
+
+.z_atom_text_area.sapMFocus
+  .sapMInputBaseContentWrapper:not(.sapMInputBaseContentWrapperState):not(
+    .sapMInputBaseReadonlyWrapper
+  ) {
+  border: none;
+}
+/* CHECKBOX */
+.z_atom_checkbox.sapMCb {
+  padding-left: 0;
+  position: relative;
+  top: -0.875rem;
+}
+
+.z_atom_checkbox.mod_left_pos30 {
+  left: 1.875rem;
+}
+
+/* Overview : We want to use our own icon instead of the normal checkbox, but not touch the controller of the component*/
+/* To do this, we hide the regular checkbox and add the icon to the :before element of the label*/
+/* The label of the component must be set to " " through setText */
+/* Is based on http://codepen.io/jamesbarnett/pen/yILjk */
+
+/* Add our custom icon before the label of the checkbox. By default icon is unchecked-icon*/
+.z_atom_checkbox > .sapMCbBg + label:before {
+  font-family: icomoon;
+  color: #003867;
+  font-size: 1.25rem;
+  display: inline-block;
+  content: "\e634";
+}
+
+/* Move the label to where the checkbox normally is*/
+.z_atom_checkbox > .sapMCbBg + label {
+  position: relative;
+  left: -0.1875rem;
+}
+
+/* When the checkbox is checked, change icon to checked-box*/
+.z_atom_checkbox > .sapMCbBg.sapMCbMarkChecked + label:before {
+  content: "\e60e";
+}
+
+/* Hide the original checkbox (sapui5 already hides it, so we hide their container)*/
+.z_atom_checkbox > .sapMCbBg {
+  display: none;
+}
+
+/* Busy dialog used in AppCache.ShowBusy() */
+.z_atom_busy_dialog .sapUiLocalBusyIndicator:focus {
+  outline: none;
+}
+
+.z_atom_busy_dialog + .sapMDialogBLyInit {
+  opacity: 0.4;
+  background: #000000;
+}
+
+/* Text labels and img carousel used in Z_DFO_APP_INTRO */
+.z_atom_text-title {
+  display: block;
+  font-family: Arial;
+  font-weight: bold;
+  font-size: 1.25rem;
+  color: #fafafa;
+  width: 100%;
+  text-align: center !important;
+}
+
+.z_atom_text-title.mod_large_margin_top {
+  margin-top: 1.875rem;
+}
+
+.z_atom_text-below_title {
+  display: block;
+  font-family: Arial;
+  font-size: 0.875rem;
+  color: #fafafa;
+  margin-top: 0.3125rem;
+  margin-left: 2.5rem;
+  margin-right: 2.5rem;
+  text-align: center !important;
+}
+
+.z_atom_text-below_title.mod_small_margin_top {
+  margin-top: 0.9375rem;
+}
+
+.z_atom_img_carousel {
+  margin-top: 1.125rem;
+  width: 13.1875rem;
+  height: 13.1875rem;
+  border: 4px solid #ffffff;
+  border-radius: 6.59375rem;
+  transition: background-image 0.7s ease-in-out;
+  background-size: 13.1875rem;
+  /*background-size: cover;*/
+  background-repeat: no-repeat;
+  background-position: 50%;
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.z_atom_img_carousel-index_icon {
+  font-size: 0.625rem;
+  color: #fafafa;
+  opacity: 0.4;
+  padding-left: 0.3125rem;
+  padding-right: 0.3125rem;
+}
+
+.z_atom_img_carousel-index_icon.mod_is_active {
+  opacity: 1;
+}
+/*
+#oVBoxAppIntroCenter[data-activeindex="0"] #oIconImgIndex1,
+#oVBoxAppIntroCenter[data-activeindex="1"] #oIconImgIndex2,
+#oVBoxAppIntroCenter[data-activeindex="2"] #oIconImgIndex3,
+#oVBoxAppIntroCenter[data-activeindex="3"] #oIconImgIndex4 {
+  opacity: 1;
+}
+
+#oVBoxAppIntroCenter[data-activeindex="0"] #app_intro_img_carousel {
+  background-image: url("./../images/z_dfo_app_intro/z_dfo_app_intro_1.webp");
+}
+#oVBoxAppIntroCenter[data-activeindex="1"] #app_intro_img_carousel {
+  background-image: url("./../images/z_dfo_app_intro/z_dfo_app_intro_2.webp");
+}
+#oVBoxAppIntroCenter[data-activeindex="2"] #app_intro_img_carousel {
+  background-image: url("./../images/z_dfo_app_intro/z_dfo_app_intro_3.webp");
+}
+#oVBoxAppIntroCenter[data-activeindex="3"] #app_intro_img_carousel {
+  background-image: url("./../images/z_dfo_app_intro/z_dfo_app_intro_4.webp");
+}
+*/
+.mod_align_center_carousel {
+  margin: auto;
+  position: absolute;
+  top: 0;
+  left: 0;
+  /* calculated by contents of neste and icon indexes */
+  bottom: 7.1875rem;
+  right: 0;
+  /* Calculated by contents */
+  height: 21.125rem;
+}
+
+/* TIMEPICKER */
+.z_atom_timepicker-input-native {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  border: none;
+  appearance: none;
+  -webkit-appearance: none;
+  color: transparent;
+  background: transparent;
+}
+
+.z_atom_timepicker-input-visible > input {
+  height: 1em;
+  border: none;
+  text-align: right;
+  background: transparent;
+}
+
+.mod-off-screen {
+  position: absolute;
+  left: -999em;
+}
+
+/* VBOX MODs */
+
+/* used in z_dfo_onboarding */
+.sapMVBox.mod_align_bottom {
+  position: absolute;
+  bottom: 0;
+}
+
+.sapMVBox.mod_full_width {
+  width: 100%;
+}
+
+.sapMVBox.mod_full_width > div {
+  width: 100%;
+}
+
+/* MEDIA QUERIES */
+@media (max-width: 640px) {
+  .z_atom_page.mod_page_signallogo:before {
+    font-size: 18rem;
+  }
+}
+
+/* ONBOARDING */
+/* ADDED FROM Z_DFO_RESOURCES */
+/* New page styles */
+/* Timewriting page needed calendar content needed custom margin from header */
+.z_atom_page.sapMPageWithHeader.sapMPageWithSubHeader
+  > section#oPageCalendar-cont {
+  top: 6.25rem;
+}
+
+/* Search field delta */
+.z_atom_search_field > .sapMSFF > .sapMSFI {
+  line-height: 2.875rem;
+}
+
+.z_atom_search_field > .sapMSFF {
+  padding-right: 3rem;
+}
+
+/* Popup - Fix for min-width larger than screen */
+.z_atom_popup {
+  min-width: 80% !important;
+}
+
+/* Z_ATOM_TIMEWHEEL */
+.z_atom_timewheel-container {
+  min-height: 300px;
+}
+
+.z_atom_timewheel-svg {
+  display: block;
+  margin: 0 auto;
+}
+
+.z_atom_timewheel-svg .z_atom_timewheel-wheel {
+  fill: #909090;
+}
+
+.z_atom_timewheel-svg .z_atom_timewheel-wheel-inner {
+  fill: #383838;
+}
+
+.z_atom_timewheel-txt-icon_caret_up {
+  font-family: icomoon;
+  fill: #fafafa;
+}
+
+.z_atom_timewheel-txt-icon_caret_up:active {
+  fill: #00a4ff;
+}
+
+z_atom_timewheel-txt-icon_caret_up:focus {
+  outline: none !important;
+}
+
+.z_atom_timewheel-svg .z_atom_timewheel-labels .z_atom_timewheel-txt-title {
+  font-family: Myriad, "Helvetic Neue", Helvetica, Arial;
+  text-anchor: middle;
+  fill: #ffffff;
+}
+
+.z_atom_timewheel-svg .z_atom_timewheel-labels .z_atom_timewheel-txt-time {
+  font-family: Myriad, "Helvetic Neue", Helvetica, Arial;
+  text-anchor: middle;
+  fill: #fafafa;
+}
+
+.z_atom_timewheel-svg .z_atom_timewheel-arcs .z_atom_timewheel-arc {
+  fill: #00a4ff;
+}
+
+.z_atom_timewheel-svg
+  .z_atom_timewheel-arcs
+  .z_atom_timewheel-arc.mod_inactive {
+  fill: #909090;
+}
+
+.z_atom_timewheel-handle {
+  fill: #ffffff;
+  stroke: #4a4a4a;
+}
+
+.z_atom_timewheel-length_container {
+  display: none;
+  text-align: center;
+}
+
+.z_atom_timewheel-length_label {
+  color: #7a7a7a;
+  font-size: 0.875rem;
+  font-family: Arial;
+}
+
+.z_atom_timepicker-input-native {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  border: none;
+  appearance: none;
+  -webkit-appearance: none;
+  color: transparent;
+  background: transparent;
+  z-index: 5;
+  outline: none;
+}
+
+/* TRAVEL - Messages color */
+.z_atom_message4.mod_not_transparent {
+  background: #f7e2e4;
+}
+
+.z_atom_message3.mod_not_transparent {
+  background: #fffde8;
+}
+
+.z_atom_message2.mod_not_transparent {
+  background: #e6f1f9;
+}
+
+/* New tab bar styles */
+.z_atom_tab_bar_header .sapMITBTextOnly > .sapMITBItem {
+  padding: 0 !important;
+  margin: 0 !important;
+  height: 3rem;
+}
+.z_atom_tab_bar_header .sapMITBTextOnly > .sapMITBItem > .sapMITBTab {
+  margin-bottom: 0;
+}
+.z_atom_tab_bar .sapMITBTextOnly > .sapMITBItem > .sapMITBText {
+  color: #ffffff !important;
+  text-shadow: none;
+  text-align: center;
+  padding-top: 0.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 1rem;
+  top: 0;
+}
+.z_atom_tab_bar .sapMITBTextOnly > .sapMITBItem > .sapMITBContentArrow {
+  top: -0.275rem;
+}
+
+.z_atom_page.sapMPageWithHeader.sapMPageWithSubHeader.mod-with_tab_bar_subheader
+  > section {
+  top: 8.15rem;
+}
+
+/* Counter icon */
+.z_atom_counter_icon {
+  border-radius: 50%;
+  background: #ffffff;
+  color: #012a4c;
+  margin-left: 0.625rem;
+  padding: 0.125rem;
+  width: 0.75rem;
+  height: 0.75rem;
+  font-size: 0.625rem;
+  display: -webkit-inline-flex;
+  display: inline-flex;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-align-items: center;
+  align-items: center;
+}
+.z_atom_counter_icon.mod_main_menu {
+  background: #d0021b;
+  color: #fff;
+  padding: 0.125rem;
+  position: relative;
+  top: -0.625rem;
+  left: -0.875rem;
+  margin-left: 0;
+  font-family: "Arial";
+  vertical-align: middle;
+}
+
+.z_atom_list_menu-item-icon.mod-counter_icon {
+  display: -webkit-flex;
+  display: flex;
+  -webkit-align-items: center;
+  align-items: center;
+  padding-right: 0.125rem;
+}
+
+/* Header icons */
+.z_atom_header-icon {
+  font-size: 1.5rem;
+  padding: 0 0.625rem;
+}
+
+.z_atom_header-icon.mod_icon_plus {
+  font-size: 1.5rem;
+}
+
+.z_atom_header-icon.mod_icon_left {
+  font-size: 1.5rem;
+  outline: none;
+}
+
+.z_atom_header-icon.mod_icon_right {
+  font-size: 1.5rem;
+}
+
+.z_atom_header.sapMIBar .z_atom_header-icon.sapMBarChild {
+  margin-left: 0rem;
+}
+
+.z_atom_header.sapMBar .z_atom_header-icon.sapUiIcon:focus {
+  outline: none;
+}
+
+/* Sticky tab bar header */
+.z_atom_tab_bar_header {
+  text-shadow: none;
+}
+
+.z_atom_tab_bar_header > .sapMBarMiddle > .sapMBarContainer {
+  padding: 0;
+}
+
+.z_atom_tab_bar_header .z_atom_tab_bar {
+  line-height: initial;
+}
+
+.z_atom_tab_bar_header .z_atom_tab_bar > .sapMITBContainerContent {
+  height: 0;
+  border: none;
+}
+
+.z_atom_tab_bar_header .sapMITBItem {
+  margin: 0;
+}
+
+.z_inner_type_stickyheader {
+  position: fixed !important;
+  z-index: 1 !important;
+  width: 100% !important;
+}
+
+/* New list styles */
+.z_atom_list-item {
+  position: relative;
+}
+
+.z_atom_list .sapMListNoData {
+  color: #4a4a4a;
+}
+
+/* Ensure comment icon has enough room */
+.mod_flex_no_shrink_last_item > .sapMFlexItem:nth-child(2) {
+  flex-shrink: 0;
+}
+
+/* Make sure list header sections wrap */
+.z_atom_list > .sapMListHdr {
+  white-space: normal;
+  text-transform: uppercase;
+}
+
+.z_atom_list_header {
+  text-transform: uppercase;
+}
+
+.z_atom_list-item-status-icon.mod-others_removed {
+  color: #7a7a7a;
+}
+
+.z_atom_list-item-status-icon.mod-multiple_persons {
+  color: #4a4a4a;
+}
+
+.z_atom_list-item-text-main.mod-non_selectable,
+.z_atom_list-item-text-sub.mod-non_selectable {
+  user-select: none !important;
+  -webkit-user-select: none !important;
+  -ms-user-select: none !important;
+}
+
+/* Day screen indicator color reverted to black */
+.z_atom_list-item-column-left.is-public-holiday {
+  border-right-color: #4a4a4a;
+}
+
+.z_atom_list-item-column-left.is-absence {
+  border-right-color: #4a4a4a;
+}
+
+.z_atom_list-item-column-left.is-time-entry {
+  border-right-color: #4a4a4a;
+}
+
+.z_atom_list.mod-toggle-select .z_atom_list-item-column-left {
+  min-width: 0;
+  left: -1rem;
+  -webkit-transition: all 0.25s ease-in-out;
+  transition: all 0.25s ease-in-out;
+}
+
+.z_atom_list.mod-show-toggle-select .z_atom_list-item-column-left {
+  min-width: 5rem;
+  left: 0;
+}
+
+.z_atom_list-item-column-left.mod-multi-select {
+  padding-right: 0;
+  margin-right: 0;
+  border-right: 0;
+  -webkit-align-items: center;
+  align-items: center;
+}
+
+.z_atom_list-item.mod-top-item {
+  background-color: #f5f5f5 !important;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0.625rem !important;
+  padding-right: 0.625rem !important;
+}
+
+/* Remove radiobutton when setting mode to Single Select on list */
+.z_atom_list-item.mod-singleselect .sapMLIBSelectS {
+  display: none;
+}
+
+.z_atom_list-item.mod-hide-radiobutton .sapMLIBSelectS {
+  display: none;
+}
+
+/* Page background (new) */
+.z_atom_page.z_atom_page_grey {
+  background: #fafafa !important;
+}
+
+/* remove text color flickering while pressing an item */
+.z_atom_list-item.sapMLIBActive .z_atom_list-item-text-main {
+  color: #012a4c !important;
+}
+
+.z_atom_list-item.sapMLIBActive
+  .z_atom_list-item-status-icon.mod-others-removed {
+  color: #7a7a7a;
+}
+
+.z_atom_list-item.sapMLIBActive
+  .z_atom_list-item-status-icon.mod-multiple_persons {
+  color: #4a4a4a;
+}
+
+/* DELTA FOR TIMEWRITING CALENDAR */
+.cal_td_weekno {
+  width: 40px;
+  font-size: 16px !important;
+  background: #ffffff;
+  text-align: center;
+  text-shadow: none;
+  border: 2px solid #fafafa;
+}
+
+/* DELTA FOR TIMEWRITING TIME PICKER */
+.timepicker-numeric-input.mod-hours {
+  text-align: left;
+  width: 1.4rem;
+}
+
+.timepicker-numeric > div {
+  text-shadow: none !important;
+}
+
+.timepicker-numeric-seperator {
+  position: relative;
+  top: -0.0625rem;
+}
+
+.timepicker_input > .sapMInputBaseInner {
+  height: 1.2rem !important;
+}
+
+/* Overwrite clickable texts color (from #003867 to #012a4c) */
+.z_atom_list-item-text-main {
+  color: #012a4c;
+}
+
+.z_atom_list-item-text-sub.mod-emphasized {
+  font-weight: bold;
+}
+
+.z_atom_list_menu-item-text-main {
+  color: #012a4c !important;
+}
+
+.z_atom_list_menu-item {
+  padding: 1.125rem 0 !important;
+}
+
+.z_atom_list_menu-item.mod-no_margin_bottom {
+  margin-bottom: 0rem !important;
+}
+
+.z_atom_list_menu-item-icon {
+  color: #012a4c;
+  /*width: 21px;*/
+}
+
+.z_atom_checkbox > .sapMCbBg + label:before {
+  color: #012a4c;
+}
+
+.z_atom_checkbox.sapMCbBgDis > .sapMCbBg + label:before {
+  color: #b0b0b0;
+}
+
+.z_atom_checkbox.sapMCbBgDis {
+  opacity: 1;
+}
+
+.z_atom_popup-buttons-btn > .sapMBtnInner > .sapMBtnContent {
+  color: #012a4c;
+}
+
+textarea[disabled="disabled"]::-webkit-input-placeholder {
+  color: #b0b0b0 !important;
+  opacity: 1;
+}
+
+textarea[disabled="disabled"] {
+  color: #b0b0b0 !important;
+  opacity: 1;
+}
+
+/* Make sure header button text has width inherit. jqm was overwriting this somehow so setting to important */
+.z_atom_button.mod_header_button_text.ui-btn {
+  width: inherit !important;
+}
+
+/* PANEL (collapsible) */
+.z_atom_panel_collapsible {
+  background-color: rgba(153, 153, 153, 0.05);
+}
+
+.z_atom_panel_collapsible > .sapMPanelWrappingDiv {
+  display: -webkit-flex;
+  display: flex;
+}
+.z_atom_panel_collapsible > .sapMPanelWrappingDiv > .sapMPanelExpandableIcon {
+  -webkit-order: 2;
+  order: 2;
+  -webkit-flex: 0 0 auto;
+  flex: 0 0 auto;
+  position: inherit;
+  top: inherit;
+  -webkit-transform: inherit;
+  transform: inherit;
+  font-family: icomoon !important;
+  pointer-events: none; /* make it non clickable - in order to avoid double events being triggered from both icon and list item*/
+}
+
+.z_atom_panel_collapsible
+  > .sapMPanelWrappingDiv
+  > .sapMPanelExpandableIcon:focus {
+  outline: none;
+}
+.z_atom_panel_collapsible
+  > .sapMPanelWrappingDiv
+  > .sapMPanelExpandableIcon:active {
+  outline: none;
+}
+
+.z_atom_panel_collapsible
+  > .sapMPanelWrappingDiv
+  > .sapMPanelExpandableIcon:before {
+  content: "\e60a";
+}
+
+.z_atom_panel_collapsible
+  > .sapMPanelWrappingDiv.sapMPanelWrappingDivExpanded
+  > .sapMPanelExpandableIcon:before {
+  content: "\e60b";
+}
+
+.z_atom_panel_collapsible > .sapMPanelWrappingDiv > .sapMPanelHdr {
+  -webkit-order: 1;
+  order: 1;
+  -webkit-flex: 1 0 auto;
+  flex: 1 0 auto;
+  color: #012a4c !important;
+  font-size: 0.875rem;
+  font-weight: bold;
+  font-family: Arial;
+  text-shadow: none;
+}
+
+.z_atom_panel_collapsible > .sapMPanelContent {
+  padding: 0;
+  background-color: #fafafa;
+}
+
+.z_atom_panel_collapsible_outer {
+  border: 0 !important;
+  background-color: rgba(153, 153, 153, 0.05) !important;
+}
+
+/* Styles for UI5 Calendar */
+.z_atom_calendar .sapMListTbl {
+  border-collapse: collapse;
+}
+
+.z_atom_calendar-column {
+  background: #ffffff !important;
+  border: 1px solid #fafafa !important;
+  padding-left: 0.49rem;
+}
+
+.z_atom_calendar-column.mod-header {
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.25rem !important;
+  text-align: center !important;
+}
+
+.z_atom_calendar-column.mod-header > .sapMLabel {
+  font-size: 0.7rem !important;
+  font-weight: bold !important;
+  font-family: Arial !important;
+  color: #333 !important;
+}
+
+.z_atom_calendar-column.mod-week_nos {
+  padding-left: 0.25rem;
+}
+
+.z_atom_calendar-column.mod-week_nos:not(.sapMListTblHeaderCell) {
+  border-right: solid 2px #666 !important;
+}
+
+.z_atom_calendar-column.mod-dates > .sapMText {
+  font-size: 16px !important;
+  text-shadow: none !important;
+  font-family: Arial !important;
+  color: #333 !important;
+}
+
+.z_atom_calendar-column.mod-dates.mod-buttons {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.z_atom_calendar-column.mod-selected > .sapMText {
+  color: #ffffff !important;
+}
+
+.z_atom_calendar-column.mod-selected {
+  background: #003867 !important;
+  border: 1px solid #ffffff !important;
+}
+
+.z_atom_calendar-column.mod-dark_blue > .sapMText {
+  color: #ffffff !important;
+}
+
+.z_atom_calendar-column.mod-dark_blue
+  > .z_atom_calendar-column-button
+  > .sapMBtnText {
+  color: #ffffff !important;
+}
+
+.z_atom_calendar-column.mod-dark_blue {
+  background: #003867 !important;
+  border: 1px solid #ffffff !important;
+}
+
+.z_atom_calendar-column.mod-reduce_last_child_padding {
+  padding-right: 0.5rem;
+}
+
+.z_atom_calendar-column.mod-weekends {
+  background: #f0f0f0 !important;
+  border: 1px solid #ffffff !important;
+}
+
+.z_atom_calendar-column.mod-grey {
+  background: #f0f0f0 !important;
+  border: 1px solid #ffffff !important;
+}
+
+.z_atom_calendar-column.mod-public_holiday {
+  background: #fff795 !important;
+  border: 1px solid #ffffff !important;
+}
+
+.z_atom_calendar-column.mod-yellow {
+  background: #fff795 !important;
+  border: 1px solid #ffffff !important;
+}
+
+.z_atom_calendar-column.mod-absence {
+  background: #9ad2ff !important;
+  border: 1px solid #fafafa !important;
+}
+
+.z_atom_calendar-column.mod-blue {
+  background: #9ad2ff !important;
+  border: 1px solid #fafafa !important;
+}
+
+.z_atom_calendar-column.mod-some_hours {
+  background: #d8eeaf !important;
+  border: 1px solid #fafafa !important;
+}
+
+.z_atom_calendar-column.mod-light_green {
+  background: #d8eeaf !important;
+  border: 1px solid #fafafa !important;
+}
+
+.z_atom_calendar-column.mod-green {
+  background: #d8eeaf !important;
+  border: 1px solid #fafafa !important;
+}
+
+.z_atom_calendar-column.mod-full_hours {
+  background-color: #a0d990 !important;
+  border: 1px solid #fafafa !important;
+}
+
+.z_atom_calendar-column.mod-overtime {
+  background: #a0d990 !important;
+  border: 1px solid #fafafa !important;
+}
+
+.z_atom_calendar-column.mod-travel {
+  background-color: #f66767 !important;
+  border: 1px solid #fafafa !important;
+}
+
+.z_atom_calendar-column.mod-red {
+  background-color: #f66767 !important;
+  border: 1px solid #fafafa !important;
+}
+
+.z_atom_calendar-column.mod-no_hours {
+  background-color: #f66767 !important;
+  border: 1px solid #fafafa !important;
+}
+
+.z_atom_calendar-column.mod-today {
+  border: 3px solid #003867 !important;
+}
+
+.z_atom_calendar-column.mod-blue_border {
+  border: 3px solid #003867 !important;
+}
+
+.z_atom_calendar-column-text {
+  padding-top: 0.655rem !important;
+  padding-bottom: 0.655rem !important;
+}
+
+.z_atom_calendar-column-button {
+  padding: 0 !important;
+  height: auto;
+}
+
+.z_atom_calendar-column.mod-selected
+  > .z_atom_calendar-column-button
+  > .sapMBtnText {
+  color: #ffffff;
+}
+
+.z_atom_calendar-column-button .sapMBtnTransparent {
+  font-size: 16px !important;
+  text-shadow: none !important;
+  font-family: Arial !important;
+  color: #333;
+}
+
+/* OLD CALENDAR LEGEND */
+.calendar-legend-column {
+  display: inline-flex;
+  flex-direction: column;
+  width: 49vw;
+  padding-top: 3em;
+  padding-bottom: 1em;
+  font-size: 3.7vw;
+}
+
+.calendar-legend-row {
+  padding-right: 2%;
+  padding-bottom: 1em;
+  padding-left: 5vw;
+}
+
+.calendar-legend-box {
+  display: inline-block;
+  vertical-align: middle;
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+}
+
+.calendar-legend-text {
+  display: inline-block;
+  vertical-align: middle;
+  padding-left: 1vw;
+  font-weight: 500;
+}
+
+.calendar-legend-today {
+  border: 2px solid #003867;
+}
+
+.calendar-legend-incomplete {
+  background-color: #d8eeaf;
+}
+
+.calendar-legend-complete {
+  background-color: #a0d990;
+}
+
+.calendar-legend-absence {
+  background-color: #9ad2ff;
+}
+
+.calendar-legend-weekend {
+  background-color: #f0f0f0;
+}
+
+.calendar-legend-holiday {
+  background-color: #fff795;
+}
+
+.calendar-legend-travel {
+  background-color: #f66767;
+}
+
+.calendar-legend-no_hours {
+  background-color: #f66767;
+}
+
+.calendar-legend-selected {
+  background-color: #003867;
+}
+
+/* NEW CALENDAR LEGEND */
+.z_atom_calendar_legend > .sapMFlexBox {
+  width: 100%;
+  margin-top: 3rem;
+}
+
+.z_atom_calendar_legend-row {
+  padding-right: 2%;
+  padding-bottom: 1em;
+  padding-left: 5vw;
+}
+.z_atom_calendar_legend-box {
+  width: 20px;
+  height: 20px;
+  border-radius: 3px;
+  flex: none;
+}
+
+.z_atom_calendar_legend-box.mod-today {
+  border: 2px solid #003867;
+}
+
+.z_atom_calendar_legend-box.mod-blue_border {
+  border: 2px solid #003867;
+}
+
+.z_atom_calendar_legend-box.mod-incomplete {
+  background-color: #d8eeaf;
+}
+
+.z_atom_calendar_legend-box.mod-light_green {
+  background-color: #d8eeaf;
+}
+
+.z_atom_calendar_legend-box.mod-complete {
+  background-color: #a0d990;
+}
+
+.z_atom_calendar_legend-box.mod-green {
+  background-color: #a0d990;
+}
+
+.z_atom_calendar_legend-box.mod-no_hours {
+  background-color: #f66767;
+}
+
+.z_atom_calendar_legend-box.mod-red {
+  background-color: #f66767;
+}
+
+.z_atom_calendar_legend-box.mod-absence {
+  background-color: #9ad2ff;
+}
+
+.z_atom_calendar_legend-box.mod-blue {
+  background-color: #9ad2ff;
+}
+
+.z_atom_calendar_legend-box.mod-free {
+  background-color: #f0f0f0;
+}
+
+.z_atom_calendar_legend-box.mod-grey {
+  background-color: #f0f0f0;
+}
+
+.z_atom_calendar_legend-box.mod-holiday {
+  background-color: #fff795;
+}
+
+.z_atom_calendar_legend-box.mod-yellow {
+  background-color: #fff795;
+}
+
+.z_atom_calendar_legend-box.mod-selected {
+  background-color: #003867;
+}
+
+.z_atom_calendar_legend-box.mod-dark_blue {
+  background-color: #003867;
+}
+
+.z_atom_calendar_legend-box.mod-travel {
+  background-color: #f66767;
+}
+
+.z_atom_calendar_legend .sapMLabel {
+  color: #333;
+  vertical-align: middle;
+  padding-left: 1vw;
+  font-weight: 500;
+  white-space: normal;
+}
+
+
+.z_atom_panel_collapsible_outer:hover {
+  background-color: rgba(153, 153, 153, 0.05) !important;
+}
+
+.z_atom_panel_collapsible_outer:focus {
+  outline: none !important;
+}
+
+.z_atom_panel_collapsible_outer.sapMLIBActive {
+  color: inherit;
+}
+
+.z_atom_panel_collapsible_outer.sapMLIBActive .sapMText {
+  color: #7a7a7a;
+}
+
+.z_atom_panel_collapsible_outer.sapMLIBActive .sapMLabel {
+  color: #7a7a7a;
+}
+
+.z_atom_panel_collapsible_loading_box {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+.z_atom_panel_collapsible_loading_box.mod-add-top-border {
+  border-top: 0.0728rem solid rgba(153, 153, 153, 0.35);
+}
+
+.z_atom_panel_collapsible_loading_spinner > .sapMLabel {
+  color: #7a7a7a;
+}
+
+/* Ref app : Z_ATOM_POPOVER */
+.z_atom_popover {
+  width: 13rem !important;
+}
+
+.z_atom_popover .sapMPopoverCont {
+  padding: 0.75rem 0.5rem 0.5rem 0.5rem;
+}
+
+.z_atom_popover-button {
+  width: 100%;
+  padding: 0rem !important;
+}
+
+.z_atom_popover-button .sapMBtnInner {
+  border: none;
+  border-radius: 0.125rem;
+  font-size: 1rem;
+  color: #003867;
+  background: none !important;
+}
+
+.z_atom_popover-button > .sapMBtnActive.sapMBtnInner {
+  color: #003867 !important;
+}
+
+.z_atom_popover-button.sapMBtn:focus > .sapMBtnInner.sapMFocusable {
+  outline: none;
+}
+
+.z_atom_popover-button .sapMBtnContent {
+  line-height: 1rem;
+  text-align: left;
+  position: relative;
+  top: 50% !important;
+  -webkit-transform: translate(0, -50%);
+  transform: translate(0, -50%);
+  white-space: normal;
+}
+
+.z_atom_popover-button .sapMBtnIcon {
+  line-height: 1rem;
+  color: #003867;
+  font-size: 1rem;
+  top: 50% !important;
+  -webkit-transform: translate(0, -50%);
+  transform: translate(0, -50%);
+}
+
+.z_atom_popover-button > .sapMBtnInner.sapMBtnActive .sapMBtnIcon {
+  color: #003867 !important;
+}
+
+.z_atom_checkbox_right {
+  margin-bottom: -2rem;
+}
+
+.z_atom_list > ul > .z_travel_header_item {
+  font-size: 0.875rem;
+  font-weight: bold;
+  font-family: Arial;
+  color: #7a7a7a;
+  background-color: rgba(153, 153, 153, 0.05);
+  border-top: 0.0728rem solid rgba(153, 153, 153, 0.35);
+  border-bottom: 0.0728rem solid rgba(153, 153, 153, 0.35);
+  padding: 2.5rem 0.625rem 1.25rem 0.625rem;
+  text-shadow: none;
+  line-height: initial;
+  height: initial;
+  text-transform: uppercase;
+}
+
+.z_travel_header_separator {
+  height: 0.75rem !important;
+  padding: 0 !important;
+  background-color: rgba(153, 153, 153, 0.05) !important;
+  border-top: 0.0728rem solid rgba(153, 153, 153, 0.35) !important;
+  border-bottom: 0.0728rem solid rgba(153, 153, 153, 0.35) !important;
+}
+
+.mod_grow {
+  -webkit-flex-grow: 1;
+  flex-grow: 1;
+}
+.mod_grow > .sapMFlexItem {
+  -webkit-flex-grow: 1;
+  flex-grow: 1 !important;
+}
+
+.mod-remove-bottom-border {
+  border-bottom: none;
+}
+
+/* Refusjoner */
+.z_footer_refusjoner_spacer {
+  height: 4rem;
+}
+
+.z_footer_refusjoner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  color: #666666;
+  background-color: #f5f5f5 !important;
+  height: 4rem;
+  line-height: initial;
+  box-shadow: 0 -0.1875rem 0.1875rem rgba(0, 0, 0, 0.06),
+    0 -0.1875rem 0.375rem rgba(0, 0, 0, 0.11) !important;
+  text-shadow: none !important;
+}
+
+.z_footer_refusjoner.mod_tall {
+  height: 5.5rem !important;
+}
+
+.z_footer_refusjoner.sapMBar .sapMText {
+  color: #666666;
+  border-top: none;
+}
+
+.z_footer_refusjoner .sapMBarContainer {
+  margin: 1.5rem 0.625rem;
+  margin-bottom: 0;
+}
+
+.z_footer_refusjoner .sapMBarRight {
+  font-weight: bold;
+}
+
+.z_overnightsupp_list .sapMListHdr {
+  /* wrap text in list header */
+  white-space: normal;
+}
+
+.mod-li-fixed-height {
+  height: 5rem;
+}
+
+.meals-hbox > .sapMFlexItem {
+  flex-grow: 1 !important;
+  -webkit-flex-grow: 1 !important;
+}
+
+.meals-li-left {
+  margin-right: 0;
+}
+
+.meals-li-right {
+  margin-left: 0;
+}
+
+/* jumping through hoops to override the black color and make it blue */
+.sapMFlexItem > .meals-input-right > input {
+  color: #012a4c !important;
+}
+
+.meals-time-divider {
+  border-left: 1px solid rgba(153, 153, 153, 0.34902);
+  height: 3rem;
+  padding-left: 1rem;
+}
+
+/* iOS SPECIFIC STYLES */
+
+html[data-sap-ui-os^="iOS"]
+  .z_atom_list_item_footer
+  .sapMBtnBase:not(.sapMBtn)
+  .sapMBtnContent {
+  line-height: 2.375rem;
+}
+
+/* PULL TO REFRESH */
+.z_atom_pull_to_refresh > .sapMPullDownText {
+  margin-top: 0.5rem;
+}
+.z_atom_pull_to_refresh > .sapMPullDownInfo {
+  display: none;
+}
+.z_atom_pull_to_refresh.mod-hide_text > .sapMPullDownText {
+  color: transparent;
+}
+
+/* Checkbox extensions */
+
+/* using a mod-class, you can change icon */
+.z_atom_checkbox.mod-minus_icon > .sapMCbBg.sapMCbMarkChecked + label:before {
+  content: "\e912";
+}
+
+/* Messagetoast */
+.sapMMessageToast {
+  padding: 2rem 0;
+  top: 100vh !important;
+  -webkit-transition: opacity 1000ms ease, top 0.5s ease-out !important;
+  transition: opacity 1000ms ease, top 0.5s ease-out !important;
+}
+
+/* PDF Viewer */
+.pdf-panel .sapMPanelContent {
+  padding: 0;
+}
+
+/* E-schema old comments */
+.z_atom_old_comments {
+  font-family: Arial;
+  font-weight: normal;
+  color: #b0b0b0 !important;
+  font-size: 0.875rem !important;
+  padding: 1.25rem 0.625rem;
+  line-height: 1.125rem !important;
+  max-width: 100% !important;
+  border-color: rgba(153, 153, 153, 0.35) !important;
+  border-top-width: 0.0728rem !important;
+  border-bottom-width: 0.0728rem !important;
+  border-top: solid;
+  border-bottom: solid;
+  overflow: hidden;
+}
+
+.z_atom_old_comments.mod-margin-below {
+  margin-bottom: 1.25rem;
+}
+
+/* Boost Chat */
+@font-face {
+  font-family: "Linearicons";
+  src: url("/fonts/Linearicons.eot?tiddjs");
+  src: url("/fonts/Linearicons.eot?tiddjs#iefix") format("embedded-opentype"),
+    url("/fonts/Linearicons.ttf?tiddjs") format("truetype"),
+    url("/fonts/Linearicons.woff?tiddjs") format("woff"),
+    url("/fonts//Linearicons.svg?tiddjs#Linearicons") format("svg");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+.open_chat {
+  height: 3.5rem;
+  width: 4rem;
+  position: fixed;
+  right: 3rem;
+  bottom: 6rem;
+  z-index: 7; /* must be lower than sap.m.Dialog */
+  visibility: hidden !important;
+  border-style: none;
+  background-size: cover;
+  background-color: transparent;
+  outline: none;
+}
+
+.open_chat.chat_button_visible {
+  visibility: visible !important;
+}

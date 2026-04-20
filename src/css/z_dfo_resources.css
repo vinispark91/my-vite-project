@@ -1,0 +1,41 @@
+.z_atom_list_menu-item:first-child {
+    margin-top: 0rem !important;
+}
+
+.z_atom_list_menu-item:last-child {
+    margin-bottom: 0rem !important;
+}
+
+.z_atom_list_item_footer {
+    background-color: transparent !important;
+    border-top: 0.0728rem solid rgba(153,153,153,0.35);
+    border-bottom: none;
+    padding: 1.25rem 0.625rem 1.25rem 0.625rem !important;
+    margin: 0rem !important;
+    text-shadow: none;
+    line-height: initial;
+    height: initial;
+}
+
+.z_atom_list_item_footer .mod-no-top-border{
+    border-top : none !important;
+}
+
+.z_atom_list_item_footer-button {
+    margin: 0rem;
+    padding: 0rem;
+    border: solid 0.1rem #e6e6e6;
+    width: 100%;
+    border-radius: 4px;
+    align-content: center;
+    outline: none;
+}
+
+.z_atom_list_item_footer-button  .sapMBtnContent {
+    color: #012a4c;
+    text-align: left;
+    font-size: 0.875rem !important;
+    padding: .5rem;
+    background: #e6e6e6;
+    height: 2.5rem;
+}

@@ -1,0 +1,133 @@
+{
+  "name": "no.dfo.sap.app",
+  "displayName": "HR Client",
+  "version": "2.1.13",
+  "description": "Rewamped Neptune HR client that builds using Cordova instead of PhoneGap",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm run build:vite && npm run build:ui5 && npm run deploy:android",
+    "build:vite": "npx vite build",
+    "build:ui5": "ui5 build --dest=www",
+    "predeploy:ios": "npm run build && cordova platform rm ios && cordova platform add ios",
+    "deploy:ios": "cordova run ios",
+    "run:ios": "cordova platform rm ios && cordova platform add ios && cordova run ios",
+    "predeploy:android": "cordova platform rm android && cordova platform add android",
+    "deploy:android": "cordova run android",
+    "release:android": "cordova build --release android"
+  },
+  "keywords": [
+    "ecosystem:cordova"
+  ],
+  "author": "Apache Cordova Team",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@globules-io/cordova-plugin-ios-xhr": "github:dfo-no/dfo_app-cordova-plugin-ios-xhr",
+    "@openui5/types": "1.120.34",
+    "@total-typescript/ts-reset": "0.6.1",
+    "@types/cordova": "0.0.34",
+    "@types/cordova-plugin-network-information": "0.0.3",
+    "@types/cordova-plugin-safariviewcontroller": "2.0.3",
+    "@types/iscroll": "5.2.10",
+    "@types/jquery": "3.5.8",
+    "@types/node": "^20.19.0",
+    "@types/xml": "1.0.11",
+    "@typescript-eslint/eslint-plugin": "8.58.1",
+    "@typescript-eslint/parser": "8.58.1",
+    "@ui5/cli": "4.0.51",
+    "@vitest/coverage-v8": "^4.1.4",
+    "cordova-android": "^15.0.0",
+    "cordova-ios": "6.2.0",
+    "cordova-plugin-fingerprint-aio": "github:simen-tranoy/cordova-plugin-fingerprint-aio#legacy",
+    "cordova-plugin-inappbrowser": "github:dfo-no/cordova-plugin-inappbrowser",
+    "eslint": "10.2.0",
+    "eslint-plugin-html": "8.1.4",
+    "jsdom": "^29.0.2",
+    "typescript": "6.0.2",
+    "ui5-tooling-transpile": "3.11.0",
+    "vite": "8.0.8",
+    "vite-plugin-static-copy": "3.4.0",
+    "vitest": "^4.1.4",
+    "xml": "1.0.1"
+  },
+  "cordova": {
+    "plugins": {
+      "cordova-plugin-device": {},
+      "cordova-plugin-file": {},
+      "cordova-plugin-filepicker": {},
+      "cordova-plugin-network-information": {},
+      "cordova-plugin-splashscreen": {},
+      "cordova-plugin-cookiemaster2": {},
+      "cordova-plugin-geolocation": {
+        "GPS_REQUIRED": "true"
+      },
+      "cordova-plugin-android-permissions": {},
+      "cordova-plugin-appavailability": {},
+      "cordova-plugin-camera": {
+        "ANDROID_SUPPORT_V4_VERSION": "27.+",
+        "CAMERA_USAGE_DESCRIPTION": "The app uses the camera to add attachments",
+        "PHOTOLIBRARY_USAGE_DESCRIPTION": "The app uses the photolibrary to add attachments",
+        "ANDROIDX_CORE_VERSION": "1.6.+"
+      },
+      "cordova-plugin-ios-camera-permissions": {
+        "MICROPHONE_USAGE_DESCRIPTION": "The app needs microphone access when capturing video from the camera",
+        "CAMERA_USAGE_DESCRIPTION": "This app needs camera access",
+        "PHOTOLIBRARY_ADD_USAGE_DESCRIPTION": "This app needs write-access to photo library",
+        "PHOTOLIBRARY_USAGE_DESCRIPTION": "This app needs read/write-access photo library access"
+      },
+      "cordova-plugin-customurlscheme": {
+        "URL_SCHEME": "dfoapp",
+        "ANDROID_SCHEME": "https",
+        "ANDROID_HOST": "dfoapp",
+        "ANDROID_PATHPREFIX": "/startApp"
+      },
+      "cordova-plugin-safariviewcontroller": {},
+      "cordova-plugin-secure-key-store": {},
+      "cordova-plugin-app-launcher": {},
+      "cordova-plugin-app-exit": {},
+      "@globules-io/cordova-plugin-ios-xhr": {},
+      "cordova-plugin-inappbrowser": {},
+      "cordova-plugin-ios-aswebauthenticationsession-api": {},
+      "cordova-plugin-statusbar": {},
+      "cordova-plugin-file-opener2": {},
+      "cordova-plugin-nativestorage": {},
+      "cordova-plugin-fingerprint-aio": {}
+    },
+    "platforms": [
+      "ios",
+      "android"
+    ]
+  },
+  "dependencies": {
+    "browser-image-compression": "1.0.17",
+    "cordova-plugin-android-permissions": "1.1.5",
+    "cordova-plugin-androidx-adapter": "1.1.3",
+    "cordova-plugin-app-exit": "0.0.2",
+    "cordova-plugin-app-launcher": "0.4.0",
+    "cordova-plugin-appavailability": "0.4.2",
+    "cordova-plugin-camera": "7.0.0",
+    "cordova-plugin-cookiemaster2": "1.0.7",
+    "cordova-plugin-customurlscheme": "5.0.2",
+    "cordova-plugin-device": "2.0.3",
+    "cordova-plugin-file": "6.0.2",
+    "cordova-plugin-file-opener2": "4.0.0",
+    "cordova-plugin-filepicker": "1.1.6",
+    "cordova-plugin-geolocation": "4.1.0",
+    "cordova-plugin-ios-aswebauthenticationsession-api": "1.1.5",
+    "cordova-plugin-ios-camera-permissions": "1.2.0",
+    "cordova-plugin-nativestorage": "2.3.2",
+    "cordova-plugin-network-information": "3.0.0",
+    "cordova-plugin-safariviewcontroller": "2.0.0",
+    "cordova-plugin-secure-key-store": "1.5.5",
+    "cordova-plugin-splashscreen": "6.0.0",
+    "cordova-plugin-statusbar": "2.4.3",
+    "hash-wasm": "4.12.0",
+    "iscroll": "5.2.0",
+    "jspdf": "4.2.1",
+    "jspdf-autotable": "5.0.7",
+    "loglevel": "1.9.2",
+    "mapbox-gl": "3.21.0",
+    "moment": "2.30.1",
+    "pdfjs-dist": "5.6.205"
+  },
+  "types": "./src/types/index.d.ts"
+}

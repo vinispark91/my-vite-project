@@ -1,0 +1,13 @@
+[
+    {
+        "idp": "IDporten",
+        "text": "login_IDPorten",
+        "icon": "sap-icon://bouvet-icons/id-porten",
+        "url": "https://login.dfo.no/mga/sps/oauth/oauth20/authorize?client_id=YsrfEUcWZrbqU6UdhAKv&redirect_uri=dfoapp://startApp&scope=openid&response_type=code&response_mode=query&idp=idporten"
+    },
+    {
+        "idp": "dfoID",
+        "text": "login_DFOId",
+        "url": "https://login.dfo.no/mga/sps/oauth/oauth20/authorize?client_id=YsrfEUcWZrbqU6UdhAKv&redirect_uri=dfoapp://startApp&scope=openid&response_type=code&response_mode=query"
+    }
+]

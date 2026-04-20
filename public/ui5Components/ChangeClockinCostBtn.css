@@ -1,0 +1,37 @@
+.z_atom_change_clockin_cost_btn {
+    all: unset;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.z_atom_change_clockin_cost_btn-time {
+    font-weight: bold;
+    color: #666;
+    -webkit-text-fill-color: #666; /* Somehow this property was there already on iOS - need to overwrite it in orde for text color to work */
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    background-color: #e8f1f8;
+    padding: 0 1rem;
+}
+
+.z_atom_change_clockin_cost_btn-cost_assignment {
+    font-size: 0.875rem;
+    flex-grow: 1;
+    padding: 0.5rem 1rem;   
+}
+
+.z_atom_change_clockin_cost_btn-cost_assignment > div{
+    color: #4a4a4a;
+    -webkit-text-fill-color: #4a4a4a; /* Somehow this property was there already on iOS - need to overwrite it in orde for text color to work */
+    font-size: 0.875rem;
+    padding-top: 0.25rem;
+}
+
+.z_atom_change_clockin_cost_btn-cost_assignment > div:first-child{
+    color: #0074C1;
+    -webkit-text-fill-color: #0074C1; /* Somehow this property was there already on iOS - need to overwrite it in orde for text color to work */
+    font-size: 1.125rem;
+    padding-top: 0;   
+}

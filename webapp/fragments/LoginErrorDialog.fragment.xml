@@ -1,0 +1,29 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Dialog
+        id="errorPopup"
+        class="z_atom_popup_error"
+        horizontalScrolling="false">
+        <customHeader>
+            <Bar design="Header" class="z_atom_popup_error-header">
+                <contentMiddle>
+                    <core:Icon src="sap-icon://bouvet-icons/warning" class="z_atom_popup_error-icon" />
+                </contentMiddle>
+            </Bar>
+        </customHeader>
+        <content>
+            <Text text="{errorDialog>/title}" class="z_atom_popup_error-title" />
+            <Text text="{errorDialog>/text}" textAlign="Center" class="z_atom_popup_error-text" />
+            <Text text="{errorDialog>/subtext}" visible="{path: 'errorDialog>/subtext', formatter: Boolean}" textAlign="Center" class="z_atom_popup_error-text mod_subtext" />
+            <Button
+                text="Ok"
+                class="z_atom_button mod-icon-left mod_small ripple-inverse"
+                press=".onOkButtonPress" />
+            <Button
+                text="Brukerstøtte"
+                class="z_atom_button mod-icon-left mod_small ripple-inverse"
+                press=".onSupportButtonPress" />
+        </content>
+    </Dialog>
+</core:FragmentDefinition>

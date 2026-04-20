@@ -1,0 +1,60 @@
+<mvc:View
+    controllerName="dfo.controller.SelectUser"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    displayBlock="true">
+
+    <Page
+        showFooter="false"
+        showHeader="false">
+        <content>
+            <VBox
+                height="100%"
+                class="z_atom_page">
+                <items>
+                    <Bar design="Header" class="z_atom_header">
+                        <contentMiddle>
+                            <Text
+                                text="{i18n>choose_user}"
+                                class="z_atom_header-text" />
+                        </contentMiddle>
+                    </Bar>
+
+                    <List
+                        noDataText="Ingen brukere"
+                        mode="SingleSelect"
+                        class="z_atom_list z_atom_list1"
+                        items="{path: 'appCacheUsers>/'}">
+                        <items>
+                            <CustomListItem
+                                type="Active"
+                                press=".onSelectUser"
+                                class="z_atom_list-item mod-singleselect ripple">
+                                <content>
+                                    <HBox>
+                                        <items>
+                                            <core:Icon
+                                                src="sap-icon://bouvet-icons/check"
+                                                class="z_atom_list-item-select-icon" />
+                                            <VBox>
+                                                <items>
+                                                    <Text
+                                                        text="{appCacheUsers>COMPANY_NAME}"
+                                                        class="z_atom_list-item-text-main z_uu_text-large" />
+                                                    <Text
+                                                        text="{appCacheUsers>UNAME}"
+                                                        class="z_atom_list-item-text-sub z_uu_text-medium" />
+                                                </items>
+                                            </VBox>
+                                        </items>
+                                    </HBox>
+                                </content>
+                            </CustomListItem>
+                        </items>
+                    </List>
+                </items>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

@@ -1,0 +1,24 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+    <Dialog
+        class="z_atom_popup_error"
+        horizontalScrolling="false"
+    >
+        <customHeader>
+            <Bar design="Header" class="z_atom_popup_error-header">
+                <contentMiddle>
+                    <core:Icon src="sap-icon://bouvet-icons/offline" class="z_atom_popup_error-icon mod_offline" />
+                </contentMiddle>
+            </Bar>
+        </customHeader>
+        <Text text="Offline" class="z_atom_popup_error-title mod_offline z_uu_text-large" />
+        <Text text="{i18n>offline_error_main}" textAlign="Center" class="z_atom_popup_error-text mod_offline z_uu_text-medium" />
+        <Text text="{i18n>offline_error_sub}" textAlign="Center" class="z_atom_popup_error-text mod_subtext mod_offline z_uu_text-medium" />
+        <Button
+            text="{i18n>offline_action}"
+            class="mod_green z_atom_button mod-icon-left mod_small mod_no_margin-top ripple-inverse"
+            press=".onPressCheckConnectivity"
+        />
+    </Dialog>
+</core:FragmentDefinition>

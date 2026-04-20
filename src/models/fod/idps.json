@@ -1,0 +1,7 @@
+[
+    {
+        "idp": "basic",
+        "text": "login_basic",
+        "onboardingRoute": "RouteBasicAuthLogin"
+    }
+]

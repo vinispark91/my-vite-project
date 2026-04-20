@@ -1,0 +1,288 @@
+/* Remove fiori signature line */
+.sapMPageHeader::before {
+  border-top: none;
+}
+
+a:focus {
+  outline: none;
+}
+
+.bouvet-large-icon > .sapMBtnInner > .sapMBtnIcon {
+  font-size: 2rem;
+}
+
+.onboarding-start-box:first-child {
+  position: relative;
+  top: -15%;
+}
+
+.onboarding-text-heading {
+  color: #7a7a7a !important;
+  font-size: 1rem !important;
+}
+
+.onboarding-text {
+  color: #7a7a7a !important;
+  font-size: 1rem;
+}
+
+.onboarding-text-sub {
+  color: #7a7a7a !important;
+  font-size: 0.8725rem;
+  display: block;
+  padding-top: 1rem;
+}
+
+.onboarding-text-loading {
+  color: #7a7a7a;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.onboarding-box-error {
+  padding-top: 2rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.onboarding-box-error > .sapMPanelHdr {
+  background-color: #cc3232;
+  text-shadow: none;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.onboarding-box-expired {
+  padding-top: 2rem;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.onboarding-box-expired > .sapMPanelHdr {
+  background-color: #fbd304;
+  text-shadow: none;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.onboarding-box-kundestotte {
+  padding-top: 2rem;
+}
+
+.onboarding-button {
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
+
+.onboarding-button > .sapMBtnInner {
+  background-color: #488ecc !important;
+}
+
+.onboarding-button:focus > .sapMBtnInner.sapMFocusable {
+  outline: none !important;
+}
+
+.onboarding-button-small-icon {
+  background-color: #488ecc;
+}
+
+.onboarding-button-small-icon > .sapMBtnInner {
+  background-color: #488ecc !important;
+}
+
+.onboarding-button-small-icon:focus > .sapMBtnInner.sapMFocusable {
+  outline: none !important;
+}
+
+.onboarding-button-small-icon > .sapMBtnInner > .sapMBtnContent {
+  text-shadow: none;
+  color: #ffffff;
+}
+
+.onboarding-button-small-icon > .sapMBtnInner > .sapMBtnIcon {
+  text-shadow: none;
+  color: #ffffff;
+}
+
+.onboarding-list-users {
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
+
+.onboarding-box-heading {
+  padding-right: 1rem;
+  padding-left: 1rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.onboarding-box-legend {
+  padding-right: 1rem;
+  padding-left: 1rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+.onboarding-box-idporten {
+  padding-right: 1rem;
+  padding-left: 1rem;
+}
+
+.onboarding-button-idporten {
+  padding-right: 2rem;
+  padding-left: 2rem;
+}
+
+.onboarding-button-idporten > .sapMBtnInner > .sapMBtnContent {
+  font-size: 1.125rem;
+  text-shadow: none;
+}
+
+.onboarding-button-idporten:focus > .sapMBtnInner.sapMFocusable {
+  outline: none !important;
+}
+
+.onboarding-button-idporten > .sapMBtnInner > .sapMBtnIcon {
+  font-size: 1.75rem;
+  text-shadow: none;
+}
+
+.dialog-box-error {
+  border: none;
+}
+
+.dialog-box-error > .sapMDialogTitle {
+  background-color: #cc3232 !important;
+}
+
+.dialog-box-error
+  > .sapMDialogTitle
+  > .sapMBarMiddle
+  > .sapMBarContainer
+  > .sapMDialogTitle {
+  font-size: 1rem !important;
+  font-weight: bold !important;
+  color: #ffffff !important;
+  text-shadow: none;
+}
+
+.dialog-box-error
+  > .sapMDialogActions
+  > .sapMDialogAction
+  > .sapMBtn
+  > .sapMFocusable {
+  outline: none !important;
+}
+
+.dialog-box-msg-warning {
+  border: none;
+}
+
+.dialog-box-msg-warning > .sapMDialogTitle {
+  background-color: #fbd304 !important;
+}
+
+.dialog-box-msg-warning
+  > .sapMDialogTitle
+  > .sapMBarMiddle
+  > .sapMBarContainer
+  > .sapMDialogTitle {
+  font-size: 1rem !important;
+  font-weight: bold !important;
+  color: #ffffff !important;
+  text-shadow: none;
+}
+
+.dialog-box-msg-warning
+  > .sapMDialogActions
+  > .sapMDialogAction
+  > .sapMBtn
+  > .sapMFocusable {
+  outline: none !important;
+}
+
+.dialog-box-msg-warning
+  > .sapMDialogSection
+  > .sapMDialogScroll
+  > .sapMDialogScrollCont
+  > .sapMList
+  > .sapMListUl
+  > .sapMLIB
+  > .sapMLIBContent
+  > .sapMSLIDiv
+  > .sapMSLIInfo {
+  white-space: normal !important;
+}
+
+.dialog-box-msg-warning
+  > .sapMDialogSection
+  > .sapMDialogScroll
+  > .sapMDialogScrollCont
+  > .sapMList
+  > .sapMListUl
+  > .sapMLIB {
+  height: inherit !important;
+}
+
+.dialog-box-msg-error {
+  border: none;
+}
+
+.dialog-box-msg-error > .sapMDialogTitle {
+  background-color: #cc3232 !important;
+}
+
+.dialog-box-msg-error
+  > .sapMDialogTitle
+  > .sapMBarMiddle
+  > .sapMBarContainer
+  > .sapMDialogTitle {
+  font-size: 1rem !important;
+  font-weight: bold !important;
+  color: #ffffff !important;
+  text-shadow: none;
+}
+
+.dialog-box-msg-error
+  > .sapMDialogActions
+  > .sapMDialogAction
+  > .sapMBtn
+  > .sapMFocusable {
+  outline: none !important;
+}
+
+.dialog-box-msg-error
+  > .sapMDialogSection
+  > .sapMDialogScroll
+  > .sapMDialogScrollCont
+  > .sapMList
+  > .sapMListUl
+  > .sapMLIB
+  > .sapMLIBContent
+  > .sapMSLIDiv
+  > .sapMSLIInfo {
+  white-space: normal !important;
+}
+
+.dialog-box-msg-error
+  > .sapMDialogSection
+  > .sapMDialogScroll
+  > .sapMDialogScrollCont
+  > .sapMList
+  > .sapMListUl
+  > .sapMLIB {
+  height: inherit !important;
+}
+
+@font-face {
+  font-family: "icomoon";
+  src: url("/fonts/icomoon.eot");
+  src: url("/fonts/icomoon.eot?#iefix") format("embedded-opentype"),
+    url("/fonts/icomoon.woff") format("woff"),
+    url("/fonts/icomoon.ttf") format("truetype"),
+    url("/fonts/icomoon.svg#icomoon") format("svg");
+  font-weight: normal;
+  font-style: normal;
+}

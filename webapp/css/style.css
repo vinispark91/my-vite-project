@@ -1,0 +1,62 @@
+/* Intro */
+.appIntroCarousel[data-activeindex="0"] .iconImgIndex0,
+.appIntroCarousel[data-activeindex="1"] .iconImgIndex1,
+.appIntroCarousel[data-activeindex="2"] .iconImgIndex2,
+.appIntroCarousel[data-activeindex="3"] .iconImgIndex3 {
+  opacity: 1;
+}
+
+.appIntroCarousel[data-activeindex="0"] #app_intro_img_carousel {
+  background-image: url("../images/intro/z_dfo_app_intro_1.webp");
+}
+.appIntroCarousel[data-activeindex="1"] #app_intro_img_carousel {
+  background-image: url("../images/intro/z_dfo_app_intro_2.webp");
+}
+.appIntroCarousel[data-activeindex="2"] #app_intro_img_carousel {
+  background-image: url("../images/intro/z_dfo_app_intro_3.webp");
+}
+.appIntroCarousel[data-activeindex="3"] #app_intro_img_carousel {
+  background-image: url("../images/intro/z_dfo_app_intro_4.webp");
+}
+
+/* Onboarding */
+.sapMInputBaseInner {
+  height: 3rem;
+}
+
+.sapMVBox.mod_align_bottom {
+  position: absolute;
+  bottom: 0;
+}
+
+.sapMVBox.mod_full_width {
+  width: 100%;
+}
+
+.sapMVBox.mod_full_width > div {
+  width: 100%;
+}
+
+/* overwrite text */
+.z_atom_button.mod_inverse_colors > .sapMBtnInner > .sapMBtnContent {
+  color: #003867;
+}
+
+.z_atom_button.mod_inverse_colors > .sapMBtnInner > .sapMBtnIcon {
+  color: #003867;
+}
+
+.z_atom_button.mod_inverse_colors > .sapMBtnInner {
+  height: 100%;
+  background-image: none;
+  background-color: #fafafa;
+  box-shadow: 0px 2px 2px rgba(0, 0, 0, 0.24);
+  border: none;
+}
+
+.z_atom_dfo_logo {
+  background-image: url(../images/onboard/logo_dfo.svg) !important;
+  background-repeat: no-repeat !important;
+  background-position: 50% 30% !important;
+  background-size: 75vw !important;
+}

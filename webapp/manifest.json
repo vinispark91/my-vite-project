@@ -1,0 +1,161 @@
+{
+  "_version": "1.17.0",
+  "sap.app": {
+    "id": "dfo",
+    "type": "application",
+    "i18n": {
+      "bundleName": "dfo.i18n.i18n",
+      "supportedLocales": ["no", "en"],
+      "fallbackLocale": "no"
+    },
+    "title": "",
+    "description": "",
+    "applicationVersion": {
+      "version": "1.0.0"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "rootView": {
+      "viewName": "dfo.view.App",
+      "type": "XML",
+      "async": true,
+      "id": "rootApp"
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "viewType": "XML",
+        "viewPath": "dfo.view",
+        "controlId": "rootApp",
+        "controlAggregation": "pages",
+        "async": true
+      },
+      "routes": [
+        {
+          "name": "RouteIntro",
+          "pattern": "",
+          "target": ["TargetIntro"]
+        },
+        {
+          "name": "RouteOnboard",
+          "pattern": "/onboard:?query:",
+          "target": ["TargetOnboard"]
+        },
+        {
+          "name": "RouteStartApp",
+          "pattern": "/startApp:?query:",
+          "target": ["TargetOnboard"]
+        },
+        {
+          "name": "RouteBasicAuthLogin",
+          "pattern": "/basicauthlogin",
+          "target": ["TargetBasicAuthLogin"]
+        },
+        {
+          "name": "RouteBasicAuthChangePassword",
+          "pattern": "/basicauthchangepassword",
+          "target": ["TargetBasicAuthChangePassword"]
+        },
+        {
+          "name": "RouteNewPasscode",
+          "pattern": "/new-passcode/{code}/{codeVerifier}:?query:",
+          "target": ["TargetPasscode"]
+        },
+        {
+          "name": "RouteConfirmNewPasscode",
+          "pattern": "/confirm-passcode",
+          "target": ["TargetPasscode"]
+        },
+        {
+          "name": "RoutePasscode",
+          "pattern": "/passcode",
+          "target": ["TargetPasscode"]
+        },
+        {
+          "name": "RouteSelectUser",
+          "pattern": "/selectuser",
+          "target": ["TargetSelectUser"]
+        },
+        {
+          "name": "RouteNeptune",
+          "pattern": "/neptune/{appName}",
+          "target": ["TargetNeptune"]
+        }
+      ],
+      "targets": {
+        "TargetIntro": {
+          "viewName": "Intro",
+          "viewId": "intro",
+          "viewLevel": 1
+        },
+        "TargetOnboard": {
+          "viewName": "Onboard",
+          "viewId": "onboard",
+          "viewLevel": 2
+        },
+        "TargetBasicAuthLogin": {
+          "viewName": "BasicAuthLogin",
+          "viewId": "basicauthlogin",
+          "viewLevel": 3
+        },
+        "TargetBasicAuthChangePassword": {
+          "viewName": "BasicAuthChangePassword",
+          "viewId": "basicauthchangepassword",
+          "viewLevel": 4
+        },
+        "TargetPasscode": {
+          "viewName": "Passcode",
+          "viewId": "passcode",
+          "viewLevel": 5
+        },
+        "TargetSelectUser": {
+          "viewName": "SelectUser",
+          "viewId": "selectuser",
+          "viewLevel": 6
+        },
+        "TargetNeptune": {
+          "viewName": "Neptune",
+          "viewId": "neptune",
+          "viewLevel": 7
+        }
+      }
+    },
+    "dependencies": {
+      "minUI5Version": "1.71.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {},
+        "sap.ui.layout": {},
+        "sap.ui.commons": {},
+        "sap.ui.unified": {}
+      }
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "dfo.i18n.i18n"
+        }
+      },
+      "idps": {
+        "type": "sap.ui.model.json.JSONModel",
+        "uri": "models/idps.json"
+      }
+    }
+  }
+}

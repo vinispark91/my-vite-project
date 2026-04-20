@@ -1,0 +1,77 @@
+{
+    "parser": "@typescript-eslint/parser",
+    "plugins": ["html"],
+    "extends": ["plugin:@typescript-eslint/recommended"],
+    "parserOptions": {
+		"ecmaVersion": 2018,
+		"sourceType": "module"
+	},
+	"globals": {
+		"log": "readonly",
+		"dfoApp": "readonly",
+		"z_cats_config": "readonly",
+		"IScroll": "readonly",
+		"cookieMaster": "readonly",
+		"NativeStorage": "readonly",
+		"CryptoJS": "readonly",
+		"ErrorOptions": "readonly",
+
+		// From UI5
+		"sap": "readonly",
+		// JQuery
+		"$": "readonly",
+		"jQuery":"readonly",
+		"JQuery": "readonly",
+
+		// JSS
+		"jss": "readonly",
+
+		// Neptune
+		"neptune": "readonly",
+		"AppCache": "readonly",
+		"jsonh": "readonly",
+		"AppDestroy": "readonly",
+		"Base64": "readonly",
+
+		// Cordova & plugins
+		"cordova": "readonly",
+		// cordova-plugin-inappbrowser
+		"InAppBrowser": "readonly",
+		"InAppBrowserEvent": "readonly",
+		// cordova-plugin-device
+		"device": "readonly",
+		// cordova-plugin-safariviewcontroller
+		"SafariViewController": "readonly",
+
+		// cordova-plugin-fingerprint-aio
+		"Fingerprint": "readonly",
+		"BiometricType": "readonly",
+		"BiometricError": "readonly",
+		"BiometricErrorCode": "readonly"
+	},
+	"env": {
+		"node": true,
+		"browser": true
+	},
+    "rules": {
+        "no-underscore-dangle": ["error", { "allowAfterThis": true, "allowAfterSuper": true }],
+		"linebreak-style": "off",
+		"no-plusplus": "off",
+		"no-case-declarations": "off",
+		"chai-friendly/no-unused-expressions": 2,
+		"require-jsdoc": "off",
+		"object-curly-spacing": ["error", "always"],
+		"default-case": "off",
+		"spaced-comment": "off",
+		"max-len": "off",
+		"indent": ["error", "tab", { "SwitchCase": 1 }],
+		"no-tabs": "off",
+		"comma-dangle": "off",
+		"class-methods-use-this": "error",
+		"no-undef": ["error", { "typeof": false }],
+		"camelcase": "off",
+		"quotes": ["error", "single"],
+		"no-var": "off",
+		"operator-linebreak": ["error", "before"]
+    }
+}

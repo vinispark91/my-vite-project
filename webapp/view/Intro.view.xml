@@ -1,0 +1,72 @@
+<mvc:View
+    controllerName="dfo.controller.Intro"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    displayBlock="true"
+>
+
+    <Page
+        id="pageAppIntro"
+        showHeader="false"
+        showFooter="false"
+        class="z_atom_page mod_page_signalblank"
+    >
+        <Button
+            text="{i18n>app_intro_skip}"
+            press=".exit"
+            class="z_atom_button mod_header_button_text ripple mod_pos_abs_right_top"
+        />
+
+        <VBox class="appIntroCarousel">
+            <customData>
+                <core:CustomData
+                    key="activeindex"
+                    value="{
+                        path: 'appIntro>/currentIndex',
+                        formatter: '.formatter.toString'
+                    }"
+                    writeToDom="true"
+                />
+            </customData>
+            <VBox class="mod_full_width mod_align_center_carousel">
+                <core:HTML
+                    id="htmlImgCarousel"
+                    content='&lt;div id="app_intro_img_carousel" class="z_atom_img_carousel"&gt;&lt;/div&gt;'
+                />
+                <Text
+                    text="{
+                        path: 'appIntro>/currentIndex',
+                        formatter: '.formatter.getTitle'
+                    }"
+                    class="z_atom_text-title mod_large_margin_top z_uu_text-large"
+                />
+                <Text
+                    text="{
+                        path: 'appIntro>/currentIndex',
+                        formatter: '.formatter.getText'
+                    }"
+                    textAlign="Center"
+                    class="z_atom_text-below_title mod_small_margin_top z_uu_text-medium"
+                />
+            </VBox>
+
+            <VBox class="mod_align_bottom mod_full_width">
+                <HBox justifyContent="Center">
+                    <core:Icon src="sap-icon://circle-task-2" class="z_atom_img_carousel-index_icon iconImgIndex0" />
+                    <core:Icon src="sap-icon://circle-task-2" class="z_atom_img_carousel-index_icon iconImgIndex1" />
+                    <core:Icon src="sap-icon://circle-task-2" class="z_atom_img_carousel-index_icon iconImgIndex2" />
+                    <core:Icon src="sap-icon://circle-task-2" class="z_atom_img_carousel-index_icon iconImgIndex3" />
+                </HBox>
+                <Button
+                    text="{
+                        path: 'appIntro>/currentIndex',
+                        formatter: '.formatter.getNextButtonText'
+                    }"
+                    press=".onNext"
+                    class="z_atom_button ripple mod_inverse_colors"
+                />
+            </VBox>
+        </VBox>
+    </Page>
+</mvc:View>

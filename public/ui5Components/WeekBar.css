@@ -1,0 +1,114 @@
+/***** bouvet.m.WeekBar *****/
+.z_atom_weekbar .z_atom_tab_bar{
+    position: relative;
+}
+
+.z_atom_weekbar > .z_atom_tab_bar .sapMITBItem.sapMITBFilter {
+    margin: 0;
+}
+
+    .z_atom_weekbar-weekbar{
+        display: flex;
+        background: #fafafa;
+        border-bottom: #d8d8d8 solid 1px;
+        align-items: center;
+    }
+
+    .z_atom_weekbar-weekbar > * {
+        color: #4a4a4a;
+    }
+
+/***** bouvet.m.WeekBarDay *****/
+.z_atom_weekbarday{
+    all: unset;
+    flex: 1 1 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+    .z_atom_weekbarday > div {
+        margin: 0.5rem 0;
+        box-sizing: border-box;
+    }
+
+    .z_atom_weekbarday.non_working_day > div {
+        color: #b0b0b0;
+    }
+
+    .z_atom_weekbarday > .day{
+        height: 1.25rem;
+    }
+    .z_atom_weekbarday > .date {
+        width: 1.75rem;
+        height: 1.75rem;
+        margin: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .z_atom_weekbarday.selected > .date{
+        border: 2px solid #143864;
+    }
+
+    .z_atom_weekbarday > .status{
+        width: 0.625rem;
+        height: 0.625rem;
+        border-radius: 50%;
+    }
+
+    .z_atom_weekbarday.full_hours > .status{
+        background-color: #a0d990;
+    }
+
+    .z_atom_weekbarday.incomplete_hours > .status{
+        background-color: #d8eeaf;
+    }
+
+    .z_atom_weekbarday.hours_missing > .status{
+        background-color: #f66767;
+    }
+
+    .z_atom_weekbarday.full_day_absence > .status{
+        background-color: #9ad2ff;
+    }
+
+    .z_atom_weekbarday.free > .status{
+        background-color: #f0f0f0;
+    }
+
+    .z_atom_weekbarday.public_holiday > .status{
+        background-color: #fff795;
+    }
+
+/***** bouvet.m.WeekBarNavBtn *****/    
+.z_atom_weekbar_nav_btn{
+    all: unset;
+    flex: 1 1 0;
+}
+
+    .z_atom_weekbar_nav_btn-inner{
+        height: 5.625rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.5rem;
+        color: #4a4a4a;
+    }
+
+    .z_atom_weekbar_nav_btn-inner::before{
+        -webkit-font-smoothing: antialiased;
+        font-family: 'icomoon';
+        content: attr(data-icon);
+    }
+
+
+/***** Placement of content section *****/
+.z_atom_page.mod-with_weekbar_subheader.sapMPageWithHeader.sapMPageWithSubHeader > section {
+    top: 8.8rem;
+}
+
+.z_atom_page.mod-with_weekbar_subheader.mod-with_tab_bar_subheader.sapMPageWithHeader.sapMPageWithSubHeader > section {
+    top: 11.85rem;
+}

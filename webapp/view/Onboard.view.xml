@@ -1,0 +1,33 @@
+<mvc:View
+    controllerName="dfo.controller.Onboard"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    displayBlock="true"
+    busyIndicatorDelay="0"
+>
+    <Page
+        id="pageChooseIdP"
+        showHeader="false"
+        showFooter="false"
+        enableScrolling="false"
+        class="z_atom_page z_atom_dfo_logo"
+    >
+        <VBox
+            alignItems="Center"
+            justifyContent="End"
+            class="mod_align_bottom mod_full_width sapUiMediumMarginBottom"
+            items="{idps>/}"
+        >
+            <Button
+                text="{
+                    path: 'idps>text',
+                    formatter: '.formatter.getText'
+                }"
+                icon="{idps>icon}"
+                press=".onIdpSelected"
+                class="z_atom_button ripple mod-icon-left mod_button_onboard"
+            />
+        </VBox>
+    </Page>
+</mvc:View>

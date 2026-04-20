@@ -1,0 +1,4 @@
+/node_modules/
+/www/**/*.js
+/www/neptune/server/openui5*
+/dist/

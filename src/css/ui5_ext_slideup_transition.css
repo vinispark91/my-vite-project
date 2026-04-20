@@ -1,0 +1,18 @@
+.sapMNavItem.bouvetMNavItemBottom {
+  -webkit-transition-property: -webkit-transform;
+  -webkit-transform: translate3d(0px, 100%, 0px);
+
+  transform: translate3d(0px, 100%, 0px);
+  transition-property: transform;
+}
+.sapMNavItem.bouvetMNavItemTop {
+  -webkit-transition-property: -webkit-transform;
+  -webkit-transform: translate3d(0px, -100%, 0px);
+  transition-property: transform;
+  transform: translate3d(0px, -100%, 0px);
+}
+
+.sapMNavItem.bouvetMNavItemSlidingVertical {
+  -webkit-transition-duration: 0.6s;
+  transition-duration: 0.6s;
+}

@@ -1,0 +1,177 @@
+/* Begin of styles for pagePasscode */
+
+/* VBox for grids */
+.bottomAlignVBoxPasscode > div:last-child {
+  position: absolute;
+  bottom: 0%;
+}
+
+.gridPinOrientation {
+  padding: 0 !important;
+  margin: 0 !important;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 100% !important;
+}
+
+.gridPinOrientation > div {
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100% !important;
+}
+
+/* Special css only for portrait*/
+@media all and (orientation: portrait) {
+  .gridPinOrientation > div {
+    width: 100% !important;
+  }
+
+  .gridPinOrientation > div:first-child {
+    position: relative;
+    transform: translateY(5%);
+    -webkit-transform: translateY(5%);
+  }
+}
+
+/* Special css only for landscape */
+@media all and (orientation: landscape) {
+  .gridPinOrientation > div:first-child {
+    height: 100%;
+    max-width: 60% !important;
+    float: left !important;
+    position: relative;
+    transform: translateY(-25%);
+    -webkit-transform: translateY(-25%);
+  }
+
+  .gridPinOrientation > div:last-child {
+    height: 100%;
+    max-width: 40% !important;
+    float: right !important;
+  }
+
+  .keyboardGrid {
+    height: 100%;
+  }
+
+  /* Center align the contents of this grid */
+  .pinInputGridData > div {
+    margin-right: auto !important;
+    margin-left: auto !important;
+    float: initial !important;
+    text-align: center;
+    overflow: initial !important;
+  }
+}
+
+.gridSpacerTop {
+  height: 1px;
+}
+
+/* Grid for Pincode Input fields */
+.pinInputGridData {
+  position: relative;
+  top: 40%;
+  padding: 0 !important;
+}
+
+.pinInputGridData > .sapUiRespGridSpanS2 {
+  overflow: initial !important;
+}
+
+.pinInputGridData > div {
+  text-align: center;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  width: 100% !important;
+  overflow: initial !important;
+}
+
+.pincodeIntroText {
+  padding-top: 1rem;
+  font-size: 1.1rem;
+  color: #211f50;
+}
+
+.pinInputFields {
+  padding: 0;
+  height: 3.75rem;
+  width: 3.125rem !important;
+  margin-right: 0.3rem;
+  margin-left: 0.3rem;
+}
+
+.pinInputFields > input {
+  width: inherit !important;
+  height: inherit !important;
+  border: 1px solid #d8d8d8;
+  font-size: 1.875rem;
+  text-align: center;
+}
+
+.pinInputFields:active,
+.sapMInputBaseDisabled {
+  opacity: 1;
+}
+
+.loginButtonEnable > .sapMBtnInner {
+  background-color: #0074c1 !important;
+}
+
+.loginButtonDisable > .sapMBtnInner {
+  background-color: #0074c1 !important;
+  opacity: 0.5;
+}
+
+.forgotPasswordLink {
+  font-size: 0.8rem !important;
+  color: #999999 !important;
+  padding-bottom: 1rem;
+  outline: none;
+}
+
+/* Grid for Numeric Keyboard */
+.keyboardGrid {
+  background-color: #000000;
+  padding: 0 !important;
+  position: absolute;
+  bottom: 0;
+}
+
+/* Last row (three childs) should not have margin */
+.keyboardGrid > div:nth-last-child(-n + 3) {
+  margin-bottom: 0rem;
+}
+
+.keyboardButtons {
+  font-size: 1.25rem !important;
+  color: #ffffff;
+  font-weight: bold;
+}
+.keyboardButtons > .sapMBtnInner > .sapMBtnContent {
+  font-size: 1.25rem !important;
+}
+
+.keyboardButtons > .sapMBtnInner {
+  color: #ffffff !important;
+  border: none !important;
+}
+
+.keyboardButtons > .sapMBtnInner > .sapUiIcon {
+  color: #ffffff;
+  font-size: 1.25rem;
+}
+
+.keyboardButtons > .sapMBtnActive {
+  background: none !important;
+  border: none !important;
+  outline-offset: 0px !important;
+}
+
+.keyboardButtons:focus > .sapMBtnInner {
+  outline: none !important;
+  outline-offset: 0px !important;
+}
+
+/* End of styles for pagePasscodeTest */

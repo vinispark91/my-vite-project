@@ -1,0 +1,93 @@
+<mvc:View
+    controllerName="dfo.controller.Passcode"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout"
+    displayBlock="true">
+
+    <Page id="pagePasscode">
+        <customHeader>
+            <Bar class="z_atom_header z_atom_header2">
+                <contentMiddle>
+                    <Text text="{path: '/type', formatter: '.formatter.getTitle'}"
+                        class="z_atom_header-text" />
+                </contentMiddle>
+            </Bar>
+        </customHeader>
+        <l:Grid class="gridPinOrientation">
+            <l:Grid defaultSpan="L12 M12 S12" class="pinInputGridData">
+                <ToolbarSpacer class="gridSpacerTop" />
+
+                <!-- Error message -->
+                <HBox alignItems="Center" visible="{path: '/error', formatter: 'Boolean'}"
+                    class="z_atom_message z_atom_message4">
+                    <core:Icon src="sap-icon://bouvet-icons/error"
+                        class="z_atom_message-icon" />
+                    <Link text="{path: '/error', formatter: '.formatter.getErrorText'}"
+                        enabled="false"
+                        class="z_atom_message-link" />
+                </HBox>
+
+                <!-- Pincode display -->
+                <HBox justifyContent="Center" alignItems="Baseline"
+                    items="{path: '/', model: 'inputField'}">
+                    <Input
+                        value="{parts: ['/pincode', 'inputField>'], formatter: '.formatter.getMaskedPin'}"
+                        editable="false" class="pinInputFields" />
+                </HBox>
+
+                <!-- Reset pin -->
+                <HBox justifyContent="Center" alignItems="Center"
+                    class="z_atom_message z_atom_message1"
+                    visible="{path: '/type', formatter: '.formatter.isActionLogin'}">
+                    <core:Icon src="sap-icon://bouvet-icons/help"
+                        class="z_atom_message-icon" />
+                    <Link text="{i18n>pincode_forgot_link}"
+                        press=".onForgotPinPress"
+                        class="z_atom_message-link z_uu_text-medium" />
+                </HBox>
+            </l:Grid>
+
+            <l:Grid defaultSpan="L4 M4 S4" class="keyboardGrid">
+                <ToolbarSpacer width="1rem">
+                    <layoutData>
+                        <l:GridData spanS="12" spanM="12" spanL="12" />
+                    </layoutData>
+                </ToolbarSpacer>
+
+                <!-- Keyboard Row 1 -->
+                <Button text="1" type="Transparent" press=".onNumberKeyPress"
+                    width="100%" class="keyboardButtons ripple" />
+                <Button text="2" type="Transparent" press=".onNumberKeyPress"
+                    width="100%" class="keyboardButtons ripple" />
+                <Button text="3" type="Transparent" press=".onNumberKeyPress"
+                    width="100%" class="keyboardButtons ripple" />
+
+                <!-- Keyboard Row 2 -->
+                <Button text="4" type="Transparent" press=".onNumberKeyPress"
+                    width="100%" class="keyboardButtons ripple" />
+                <Button text="5" type="Transparent" press=".onNumberKeyPress"
+                    width="100%" class="keyboardButtons ripple" />
+                <Button text="6" type="Transparent" press=".onNumberKeyPress"
+                    width="100%" class="keyboardButtons ripple" />
+
+                <!-- Keyboard Row 3 -->
+                <Button text="7" type="Transparent" press=".onNumberKeyPress"
+                    width="100%" class="keyboardButtons ripple" />
+                <Button text="8" type="Transparent" press=".onNumberKeyPress"
+                    width="100%" class="keyboardButtons ripple" />
+                <Button text="9" type="Transparent" press=".onNumberKeyPress"
+                    width="100%" class="keyboardButtons ripple" />
+
+                <!-- Keyboard Row 4 -->
+                <Button enabled="false" type="Transparent" width="100%"
+                    class="keyboardButtons" />
+                <Button text="0" type="Transparent" press=".onNumberKeyPress"
+                    width="100%" class="keyboardButtons ripple" />
+                <Button icon="sap-icon://bouvet-icons/backspace" type="Transparent"
+                    press=".onClearPinPress" width="100%" class="keyboardButtons ripple" />
+            </l:Grid>
+        </l:Grid>
+    </Page>
+</mvc:View>
